@@ -557,7 +557,34 @@ async function init() {
   for (const b of document.querySelectorAll('[data-step]')) b.addEventListener('click', () => addStep(b.dataset.step));
   $('#copy-yaml').addEventListener('click', () => navigator.clipboard.writeText($('#output').dataset.yaml));
   $('#download-yaml').addEventListener('click', () => download($('#output').dataset.path.split('/').pop(), $('#output').dataset.yaml, 'text/yaml'));
+  prefill();
   update();
+}
+
+/**
+ * Starts a proposal from a link, e.g. a replication candidate:
+ * ?doi=...&type=category.type&links=one per line&from=flora
+ */
+function prefill() {
+  const params = new URLSearchParams(location.search);
+  const doi = normalizeDoi(params.get('doi') ?? '');
+  const [cat, type] = (params.get('type') ?? '').split('.');
+  category = tax.categories.find((c) => c.id === cat) ?? null;
+  current = category?.types.find((t) => t.id === type) ?? null;
+  if (category) {
+    renderCategories();
+    renderTypes();
+    renderEvidence();
+  }
+  const links = (params.get('links') ?? '').split('\n').map((s) => s.trim()).filter((s) => /^https:\/\//.test(s));
+  if (current && links.length) $('#ev-urls-0').value = links.join('\n');
+  if (params.get('from') === 'flora') {
+    $('#builder').before(h('p', { class: 'notice' }, 'Started from a replication record in FORRT\'s FLoRA (CC BY 4.0). Check each replication yourself: is it independent, adequately powered and faithful to the original method? Say so in the evidence. FLoRA lists them; it does not judge them.'));
+  }
+  if (doi) {
+    $('#doi').value = doi;
+    lookup();
+  }
 }
 
 init();

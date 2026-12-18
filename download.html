@@ -18,19 +18,25 @@
 </div></header>
 <main id="main"><div class="wrap">
 <h1>Download the data</h1>
-<p class="lead">The full list of flags, updated monthly. Released 2026-10-01.</p>
+<p class="lead">The full list of flags, updated monthly. Released 2026-12-18.</p>
 <div class="panel stack">
-<p><a class="button" href="flagged-2026-10.csv.gz" download>Download flagged-2026-10.csv.gz</a></p>
-<p>Gzip-compressed CSV: unzip it, or open it directly in R, Python or most data tools. SHA-256 of the CSV: <code>d0e7c50c035d7a4ddbaaaa9ad67f4035a5b0606f8e854588635902b28d27c108</code> (<a href="flagged-2026-10.csv.sha256">checksum file</a>, which also lists the compressed file's). For other tools, see the <a href="api.html">API</a>.</p>
+<p><a class="button" href="flagged-2026-12.csv.gz" download>Download flagged-2026-12.csv.gz</a></p>
+<p>Gzip-compressed CSV: unzip it, or open it directly in R, Python or most data tools. SHA-256 of the CSV: <code>06c15516943b45ee849aad29bf154bbf838716af149146914f89dc431f7a25c1</code> (<a href="flagged-2026-12.csv.sha256">checksum file</a>, which also lists the compressed file's). For other tools, see the <a href="api.html">API</a>.</p>
 <p><strong>For meta-research:</strong> <a href="data/meta/README.md">data/meta/</a> holds the register as tables (counts by type, field and year; every decided round, rejected ones included; the flags' logic trees; dependencies between papers), with a codebook. Read its note on selection first: flags show what was found and upheld, not how common a problem is.</p>
-
+<p><a href="changes-2026-12.csv" download>What changed since the last release</a></p>
 </div>
+<h2>Other sources</h2>
+<ul>
+<li><strong>Citation links</strong> to flagged papers, from <a href="https://opencitations.net/">OpenCitations</a> (CC0): <a href="data/meta/citations.csv.gz">data/meta/citations.csv.gz</a>.</li>
+<li><strong>Replications</strong> from FLoRA, the FORRT Library of Reproduction and Replication Attempts, by <a href="https://forrt.org/">FORRT</a> (<a href="https://doi.org/10.5281/zenodo.24461022">doi:10.5281/zenodo.24461022</a>). Licensed <strong>CC BY 4.0</strong>, not CC0: credit FORRT's FLoRA when you use them. Papers that failed to replicate are in the CSV above with the source <code>flora</code>; every record, successful ones included, is in <a href="data/flora/README.md">data/flora/</a>.</li>
+<li><strong>Sample and effect sizes</strong> of originals and replications, from FReD, the FORRT Replication Database (<a href="https://github.com/forrtproject/FReD-data">FORRT</a>, CC BY 4.0): <a href="data/fred/README.md">data/fred/</a>. Shown beside replication reports; Episto computes no verdict from them.</li>
+</ul>
 <h2>This release</h2>
 <ul>
-<li>70,008 papers</li>
-<li>128,340 official notices and imported reasons</li>
+<li>72,891 papers</li>
+<li>131,887 official notices and imported reasons</li>
 <li>0 community flags</li>
-<li>0 papers that build on flagged work</li>
+<li>12,981 papers that build on flagged work</li>
 </ul>
 <h2>Columns</h2>
 <div class="table-scroll"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
@@ -41,15 +47,15 @@
 <tr><td>severity</td><td>critical, major, caution, or propagated</td></tr>
 <tr><td>scope, scope_ref</td><td>What the flag covers: whole-paper, claim, figure, table or dataset</td></tr>
 <tr><td>summary</td><td>Plain-language description of the problem</td></tr>
-<tr><td>status</td><td>official, verified, withdrawn, or computed</td></tr>
+<tr><td>status</td><td>official, verified, withdrawn, imported (failed replications from FLoRA), or computed</td></tr>
 <tr><td>round, panel_size, votes_holds, decided</td><td>For community flags: the deciding round, panel size, reviewers who found the flag holds, and the date</td></tr>
-<tr><td>source</td><td>retraction-watch, community or computed. Rows keep their source's terms.</td></tr>
+<tr><td>source</td><td>retraction-watch, community, flora or computed. Rows keep their source's terms: flora rows are CC BY 4.0.</td></tr>
 <tr><td>evidence_urls</td><td>Links to the evidence, separated by "|"</td></tr>
 <tr><td>paper_url, taxonomy_version</td><td>The paper's page on this site, and the taxonomy version used</td></tr>
 </tbody></table></div>
 <p class="hint">Cells that a spreadsheet would run as a formula start with an apostrophe.</p>
 <h2>Earlier releases</h2>
-<p class="hint">Earlier releases will be listed here.</p>
+<ul><li><a href="archive/flagged-2026-10.csv.gz">flagged-2026-10.csv.gz</a></li></ul>
 </div></main>
 <footer class="site"><div class="wrap">
 <p>Episto flags specific problems with specific research, decided by randomly drawn panels of pseudonymous reviewers. Flags are not judgements of people.</p>

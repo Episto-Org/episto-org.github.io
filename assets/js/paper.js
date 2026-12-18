@@ -2,7 +2,8 @@
 
 import { logicMap } from './logicmap.js';
 import { h, $, clear, severityChip, severityLabel, getParams, status } from './dom.js';
-import { loadPaper, loadTaxonomy, taxonomyLookup, loadIndex } from './data.js';
+import { loadPaper, loadTaxonomy, taxonomyLookup, loadIndex, loadReplications } from './data.js';
+import { TIER_LABEL, recordLine, reportLink, proposeUrl, sizesLine } from './candidates.js';
 
 const IF_YOU_CITE = {
   critical: 'Do not rely on this work for the flagged finding.',
@@ -45,6 +46,7 @@ function decisionLine(f) {
     const verb = f.status === 'withdrawn' ? 'Withdrawn after dispute' : 'Verified';
     return `${verb}: ${f.votesHolds} of ${f.panel} reviewers found the flag holds · round ${f.round} · ${f.decided}`;
   }
+  if (f.source === 'flora') return `Failed to replicate, recorded by FORRT's FLoRA (CC BY 4.0)${f.decided ? ` · first failed report ${f.decided}` : ''} · imported, not decided by a panel`;
   return `Official notice, recorded by Retraction Watch${f.decided ? ` · ${f.decided}` : ''}`;
 }
 
@@ -54,7 +56,7 @@ function flagCard(f, lookup) {
   const card = h('article', { class: `card sev-${f.severity}${withdrawn ? ' withdrawn' : ''}` });
   card.append(
     h('div', { class: 'result-head' }, severityChip(f.severity), withdrawn ? h('span', { class: 'badge' }, 'Withdrawn') : null,
-      h('span', { class: 'badge' }, f.source === 'community' ? 'Community flag' : 'Official notice')),
+      h('span', { class: 'badge' }, f.source === 'community' ? 'Community flag' : f.source === 'flora' ? 'Replication (FLoRA)' : 'Official notice')),
     h('h3', null, `${type?.category.label ?? f.category} › `, h('a', { href: `guide.html#${f.key}`, title: type?.description }, type?.label ?? f.key)),
     h('p', null, f.summary),
   );
@@ -92,6 +94,24 @@ async function relatedList(ids) {
   }));
 }
 
+const VERDICT = { successful: 'Replicated', failed: 'Failed to replicate', mixed: 'Mixed', flawed: 'Replicated, with a claimed artefact', robust: 'Robust', reproducible: 'Reproduced from the data', robustness_challenge: 'Robustness challenged', computational_issue: 'Not reproduced from the data', uninformative: 'No clear result' };
+
+/** The replication record, from FLoRA: a neutral block apart from the flags. */
+function replicationSection(doi, r) {
+  return [
+    h('h2', null, 'Replication record'),
+    h('p', null, `${TIER_LABEL[r.tier] ?? r.tier}: ${recordLine(r.counts)} (FORRT FLoRA).`),
+    h('ul', null, r.reports.map(([id, v, year, title, sev, effects]) => h('li', null, `${VERDICT[v] ?? v}: `,
+      reportLink(id) ? h('a', { href: reportLink(id), rel: 'noopener noreferrer nofollow' }, title || id) : title || id,
+      year ? ` (${year})` : '', sev ? [' ', severityChip(sev), ' ', h('a', { href: `paper.html?id=${encodeURIComponent(`doi:${id}`)}` }, 'this report is in the register')] : null,
+      sizesLine(effects) ? h('span', { class: 'hint' }, h('br'), sizesLine(effects)) : null))),
+    r.queue ? h('p', null, h('a', { href: proposeUrl('member/propose.html', doi, r) }, 'Propose a flag from these replications')) : null,
+    h('p', { class: 'hint' }, 'From FLoRA, the FORRT Library of Reproduction and Replication Attempts (',
+      h('a', { href: 'https://forrt.org/', rel: 'noopener noreferrer' }, 'FORRT'), ', ', h('a', { href: 'https://doi.org/10.5281/zenodo.24461022', rel: 'noopener noreferrer' }, 'doi:10.5281/zenodo.24461022'),
+      ', CC BY 4.0)', r.reports.some((x) => x[5]) ? [', with sample and effect sizes from FReD, the FORRT Replication Database (CC BY 4.0)'] : '', '.'),
+  ];
+}
+
 async function init() {
   const root = $('#paper');
   const id = getParams().get('id');
@@ -101,6 +121,20 @@ async function init() {
     [paper, taxonomy] = await Promise.all([loadPaper(id), loadTaxonomy()]);
   } catch (e) {
     return status(root, `This page could not be loaded: ${e.message}`, 'error');
+  }
+  const doiOf = (x) => (x.startsWith('doi:') ? x.slice(4) : null);
+  const replications = await loadReplications().catch(() => null);
+  const rep = replications?.papers[doiOf(paper?.id ?? id) ?? ''] ?? null;
+  if (!paper && rep) {
+    document.title = `${rep.title ?? doiOf(id)} · Episto`;
+    clear(root).append(
+      h('h1', null, rep.title ?? doiOf(id)),
+      h('p', { class: 'meta' }, [rep.journal, rep.year].filter(Boolean).join(' · '), ' · ', h('a', { href: `https://doi.org/${doiOf(id)}`, rel: 'noopener noreferrer' }, `doi:${doiOf(id)}`)),
+      rep.tier === 'supported' ? h('p', null, h('span', { class: 'chip chip-replicated' }, 'Replicated'), ' Not flagged: no retraction, official notice or verified flag.')
+        : h('p', null, 'Not flagged: no retraction, official notice or verified flag.'),
+      ...replicationSection(doiOf(id), rep),
+    );
+    return;
   }
   if (!paper) return status(root, 'This paper is not in the list. It has no retractions or verified flags.', 'info');
   const lookup = taxonomyLookup(taxonomy);
@@ -137,10 +171,21 @@ async function init() {
     root.append(h('h2', null, 'Withdrawn flags'), h('p', { class: 'hint' }, 'These flags were verified once and later withdrawn after a dispute.'));
     for (const f of withdrawn) root.append(flagCard(f, lookup));
   }
+  if (rep) root.append(...replicationSection(paper.doi, rep));
+  if (paper.citations?.total) {
+    const c = paper.citations;
+    root.append(
+      h('h2', null, 'Cited since'),
+      h('p', null, `Cited by ${c.total.toLocaleString('en')} paper${c.total === 1 ? '' : 's'} in the open citation links`,
+        c.notice ? `; ${c.after.toLocaleString('en')} of them dated after the first Critical or Major notice (${c.notice}).` : '.'),
+      h('p', { class: 'hint' }, 'From ', h('a', { href: `https://opencitations.net/index/search?text=${encodeURIComponent(paper.doi)}&rule=citeddoi`, rel: 'noopener noreferrer' }, 'OpenCitations'),
+        `, as of ${c.fetched}. A citation is not always reliance: work is also cited to discuss or correct it.`),
+    );
+  }
   if (paper.citedBy.length) {
     root.append(
       h('h2', null, 'Papers citing this'),
-      h('p', { class: 'hint' }, 'From reference lists contributed to Episto; not a complete citation list.'),
+      h('p', { class: 'hint' }, 'From reference lists contributed to Episto.'),
       await relatedList(paper.citedBy),
     );
   }

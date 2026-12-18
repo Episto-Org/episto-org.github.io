@@ -51,7 +51,7 @@
   <div class="row spread">
     <div class="summary" id="summary"></div>
     <div class="row no-print">
-      <label class="check"><input type="checkbox" id="only-flagged" checked> Show flagged only</label>
+      <label class="check"><input type="checkbox" id="only-flagged" checked> Only flagged or with a replication record</label>
       <button type="button" id="copy">Copy report</button>
       <button type="button" id="csv">Download CSV</button>
       <button type="button" id="print">Print</button>
@@ -69,6 +69,7 @@
       <tr><td><span class="chip chip-major">Major</span></td><td>The flagged conclusion is not supported as stated. Parts of the work may still hold.</td></tr>
       <tr><td><span class="chip chip-caution">Caution</span></td><td>The result may hold, but should not be relied on without the stated limitation.</td></tr>
       <tr><td><span class="chip chip-propagated">Builds on flagged work</span></td><td>Not flagged itself, but cites work flagged Critical or Major.</td></tr>
+      <tr><td><span class="chip chip-replicated">Replicated</span></td><td>Replicated by others, with no failed attempt on record (FORRT's FLoRA). A paper that failed to replicate is flagged Major.</td></tr>
     </tbody>
   </table>
   <p><strong>Match confidence.</strong> <em>DOI match</em> is certain. <em>Title match</em> is very likely, but verify it. <em>Possible match</em> means most words of the title match; check it by hand. References without a DOI match less reliably, so add DOIs where you can.</p>

@@ -1,6 +1,6 @@
 // Loads the published data files. Each is fetched once per page.
 
-import { shardOf } from '../lib/shard.js';
+import { shardOf, citeShardOf } from '../lib/shard.js';
 
 const cache = new Map();
 // Data sits at <site>/data/, two levels up from this module, so pages in
@@ -47,7 +47,7 @@ export async function loadIndex() {
 /** The checker's list plus the browse fields a, j, dm, f, src, w, dt. */
 export async function loadBrowse() {
   const [index, raw, rawIndex] = await Promise.all([loadIndex(), json('browse.json'), json('index.json')]);
-  const sources = [[1, 'retraction-watch'], [2, 'community']];
+  const sources = [[1, 'retraction-watch'], [2, 'community'], [4, 'flora']];
   index.papers.forEach((r, n) => {
     const [a, j, dm, f, src, w, dt] = raw.rows[n];
     Object.assign(r, {
@@ -63,6 +63,27 @@ export async function loadBrowse() {
   return index;
 }
 export const loadTaxonomy = () => json('taxonomy.json');
+
+/** The flagged papers a paper outside the list cites, by its DOI (open citation links), or null. */
+export async function loadCites(doi) {
+  let shard;
+  try {
+    shard = await json(`cites/${citeShardOf(doi)}.json`);
+  } catch {
+    return null; // no such shard: nothing cites flagged work from there
+  }
+  return Object.prototype.hasOwnProperty.call(shard, doi) ? shard[doi].map((d) => (d.includes(':') && !d.startsWith('10.') ? d : `doi:${d}`)) : null;
+}
+
+/** FLoRA's replication records by lower-case DOI, or null when the build has none. */
+export async function loadReplications() {
+  try {
+    return await json('flora/replications.json');
+  } catch (e) {
+    if (/\(404\)/.test(e.message)) return null;
+    throw e;
+  }
+}
 
 export async function loadPaper(id) {
   const shard = await json(`papers/${shardOf(id)}.json`);

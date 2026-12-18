@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;; object-src &#39;none&#39;">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Check a reference list for retracted and flawed research.">
+<title>Candidates · Episto</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1.5l7 13H1z' fill='%23b4520a'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Episto</a>
+<nav class="main" aria-label="Main"><ul><li><a href="../index.html">Check</a></li><li><a href="../browse.html">Browse</a></li><li><a href="../guide.html">Flag guide</a></li><li><a href="../download.html">Download</a></li><li><a href="../about.html">About</a></li><li><a href="../member/index.html" aria-current="page">Members</a></li></ul></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<nav class="member-tools" aria-label="Member tools"><ul><li><a href="join.html">Join</a></li><li><a href="propose.html">Propose a flag</a></li><li><a href="candidates.html" aria-current="page">Candidates</a></li><li><a href="review.html">Review a case</a></li><li><a href="account.html">My account</a></li></ul></nav>
+<h1>Replication candidates</h1>
+<p class="lead">Papers whose robustness or reproduction was challenged, from FORRT's FLoRA. These are not flags yet. To flag one, read the report and propose it with the evidence: a lottery panel decides. Papers that failed to replicate are already flagged from FLoRA, so they are not listed here.</p>
+
+<section class="panel stack">
+  <div class="row">
+    <div class="grow"><label for="tier">Queue</label><br><select id="tier"></select></div>
+    <div class="grow"><label for="q">Search titles and journals</label><br><input id="q" type="search" autocomplete="off"></div>
+  </div>
+  <p id="count" class="hint" aria-live="polite"></p>
+</section>
+
+<ol id="list" class="results candidates"></ol>
+<div class="row"><button type="button" id="more" hidden>Show more</button></div>
+
+<p class="hint">Papers Episto already flags are left out: an existing notice or flag comes first. Replication records from FLoRA, the FORRT Library of Reproduction and Replication Attempts (<a href="https://forrt.org/">FORRT</a>, <a href="https://doi.org/10.5281/zenodo.24461022">doi:10.5281/zenodo.24461022</a>), CC BY 4.0.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Episto flags specific problems with specific research, decided by randomly drawn panels of pseudonymous reviewers. Flags are not judgements of people.</p>
+<ul>
+<li><a href="../about.html">How flags are decided</a></li>
+<li><a href="../download.html">Download the data</a></li>
+<li><a href="../member/index.html">Members</a></li>
+
+</ul>
+</div></footer>
+<script type="module" src="../assets/js/candidates.js"></script>
+</body>
+</html>

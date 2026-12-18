@@ -42,3 +42,13 @@ selection. Prevalence needs a random sample: Episto projects draw one.
   `references` (a reference list submitted to Episto cites a paper
   flagged Critical or Major). Reference lists are counted only when members
   submitted them; the checker collects nothing.
+- **citations.csv.gz**: every open citation link to a paper flagged
+  Critical or Major, from OpenCitations (CC0): `citing_doi`, `cited_doi`,
+  `citing_date` (the citing paper's date), `notice_date` (the cited
+  paper's first Critical or Major notice) and `after_notice` (yes, no, or
+  empty when a date is missing). A citation is not always reliance: work is
+  also cited to discuss or correct it. Coverage follows the reference lists
+  publishers deposit: strong for recent journal articles, thinner for books,
+  older work and some publishers.
+- Replication records (FLoRA, CC BY 4.0) are not here: they are in
+  data/flora/, apart from this CC0 export.

@@ -117,6 +117,7 @@ function item(r, f) {
       keys.map(({ key }) => h('a', { class: 'tag', href: `guide.html#${key}` }, lookup.types.get(key)?.label ?? key)),
       r.p ? h('span', { class: 'tag' }, `Cites ${r.p} flagged paper${r.p === 1 ? '' : 's'}`) : null,
       r.src.includes('community') ? h('span', { class: 'badge' }, 'Community flag') : null,
+      r.src.includes('flora') ? h('span', { class: 'badge' }, 'Replication (FLoRA)') : null,
     ),
   );
 }

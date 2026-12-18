@@ -22,9 +22,9 @@
 <h2>For meta-research and machine learning</h2>
 <p>The register is also published as tables for bulk use, free for any purpose under CC0, machine learning included: <a href="data/meta/README.md">data/meta/</a>, listed under <code>meta</code> in <code>api.json</code>. It holds counts by type, field and year, every decided round, the dependencies between papers, and the flags' logic trees (<code>logic.jsonl</code>): each argument's claims, the load-bearing claim, the failure and what follows, with the tree written as one line of logic. The files carry no personal data, and a new set comes with every monthly build.</p>
 <h2>Every flagged paper at once</h2>
-<p>Download <a href="flagged-2026-10.csv.gz">flagged-2026-10.csv.gz</a> (gzip-compressed CSV, released monthly; the columns are on the <a href="download.html">download page</a>). Checking your own lists against it keeps them on your computer.</p>
-<pre>curl -O https://episto-org.github.io/flagged-2026-10.csv.gz
-gunzip flagged-2026-10.csv.gz</pre>
+<p>Download <a href="flagged-2026-12.csv.gz">flagged-2026-12.csv.gz</a> (gzip-compressed CSV, released monthly; the columns are on the <a href="download.html">download page</a>). Checking your own lists against it keeps them on your computer.</p>
+<pre>curl -O https://episto-org.github.io/flagged-2026-12.csv.gz
+gunzip flagged-2026-12.csv.gz</pre>
 <h2>One paper by DOI</h2>
 <p>Each paper's record sits in <code>data/papers/&lt;xx&gt;.json</code>, where <code>xx</code> is the first byte, in hex, of the 32-bit FNV-1a hash of its id, <code>doi:</code> followed by the lower-case DOI.</p>
 <pre>function shardOf(id) {
