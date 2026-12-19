@@ -14,26 +14,28 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
 <a class="brand" href="index.html">Episto</a>
-<nav class="main" aria-label="Main"><ul><li><a href="index.html">Check</a></li><li><a href="browse.html">Browse</a></li><li><a href="guide.html">Flag guide</a></li><li><a href="download.html" aria-current="page">Download</a></li><li><a href="about.html">About</a></li><li><a href="member/index.html">Members</a></li></ul></nav>
+<nav class="main" aria-label="Main"><ul><li><a href="index.html">Check</a></li><li><a href="browse.html">Browse</a></li><li><a href="guide.html">Flag guide</a></li><li><a href="download.html" aria-current="page">Download</a></li><li><a href="patterns.html">Patterns</a></li><li><a href="about.html">About</a></li><li><a href="member/index.html">Members</a></li></ul></nav>
 </div></header>
 <main id="main"><div class="wrap">
 <h1>Download the data</h1>
-<p class="lead">The full list of flags, updated monthly. Released 2026-12-18.</p>
+<p class="lead">The full list of flags, updated monthly. Released 2026-12-19.</p>
 <div class="panel stack">
 <p><a class="button" href="flagged-2026-12.csv.gz" download>Download flagged-2026-12.csv.gz</a></p>
-<p>Gzip-compressed CSV: unzip it, or open it directly in R, Python or most data tools. SHA-256 of the CSV: <code>06c15516943b45ee849aad29bf154bbf838716af149146914f89dc431f7a25c1</code> (<a href="flagged-2026-12.csv.sha256">checksum file</a>, which also lists the compressed file's). For other tools, see the <a href="api.html">API</a>.</p>
+<p>Gzip-compressed CSV: unzip it, or open it directly in R, Python or most data tools. SHA-256 of the CSV: <code>1e662022df950becd0f4bbbdf2efb7ca5bb52f31f7933ed96e69635f4d956a8a</code> (<a href="flagged-2026-12.csv.sha256">checksum file</a>, which also lists the compressed file's). For other tools, see the <a href="api.html">API</a>.</p>
 <p><strong>For meta-research:</strong> <a href="data/meta/README.md">data/meta/</a> holds the register as tables (counts by type, field and year; every decided round, rejected ones included; the flags' logic trees; dependencies between papers), with a codebook. Read its note on selection first: flags show what was found and upheld, not how common a problem is.</p>
 <p><a href="changes-2026-12.csv" download>What changed since the last release</a></p>
 </div>
 <h2>Other sources</h2>
 <ul>
+<li><strong>Research population</strong>: works with a DOI by year and field, from <a href="https://openalex.org/">OpenAlex</a> (CC0; Priem, Piwowar &amp; Orr 2022), for rates: <a href="data/meta/population.csv">data/meta/population.csv</a>.</li>
 <li><strong>Citation links</strong> to flagged papers, from <a href="https://opencitations.net/">OpenCitations</a> (CC0): <a href="data/meta/citations.csv.gz">data/meta/citations.csv.gz</a>.</li>
 <li><strong>Replications</strong> from FLoRA, the FORRT Library of Reproduction and Replication Attempts, by <a href="https://forrt.org/">FORRT</a> (<a href="https://doi.org/10.5281/zenodo.24461022">doi:10.5281/zenodo.24461022</a>). Licensed <strong>CC BY 4.0</strong>, not CC0: credit FORRT's FLoRA when you use them. Papers that failed to replicate are in the CSV above with the source <code>flora</code>; every record, successful ones included, is in <a href="data/flora/README.md">data/flora/</a>.</li>
+<li><strong>Reproduction reports</strong> from the <a href="https://i4replication.org/">Institute for Replication</a> (I4R), its discussion paper series: papers whose report finds results not reproduced or not robust are in the CSV above with the source <code>i4r</code>, read from each report's summary; every report is linked in <a href="data/i4r/reports.json">data/i4r/</a>. The summaries are I4R's and are not copied: follow each link.</li>
 <li><strong>Sample and effect sizes</strong> of originals and replications, from FReD, the FORRT Replication Database (<a href="https://github.com/forrtproject/FReD-data">FORRT</a>, CC BY 4.0): <a href="data/fred/README.md">data/fred/</a>. Shown beside replication reports; Episto computes no verdict from them.</li>
 </ul>
 <h2>This release</h2>
 <ul>
-<li>72,891 papers</li>
+<li>72,895 papers</li>
 <li>131,887 official notices and imported reasons</li>
 <li>0 community flags</li>
 <li>12,981 papers that build on flagged work</li>

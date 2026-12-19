@@ -13,9 +13,9 @@ selection. Prevalence needs a random sample: Episto projects draw one.
 
 ## Files
 
-- **counts.csv**: one row per combination of source (community or notice),
-  category, type, severity, status, domain and publication year, with the
-  number of flags.
+- **counts.csv**: one row per combination of source (community, notice,
+  flora or i4r), category, type, severity, status, domain, field and
+  publication year, with the number of flags.
 - **rounds.csv**: one row per decided round of a community flag, rejected
   ones included: category, type, field, round, trigger, panel size, the votes
   the round needed, the votes finding the flag holds, and the outcome. No
@@ -50,5 +50,14 @@ selection. Prevalence needs a random sample: Episto projects draw one.
   also cited to discuss or correct it. Coverage follows the reference lists
   publishers deposit: strong for recent journal articles, thinner for books,
   older work and some publishers.
-- Replication records (FLoRA, CC BY 4.0) are not here: they are in
-  data/flora/, apart from this CC0 export.
+- **population.csv**: the research population from OpenAlex (CC0), so counts
+  can become rates: works with a DOI by `year`, `domain` and `field`
+  (OpenAlex primary topic), and `retracted_in_openalex`, the works OpenAlex
+  marks as retracted. counts.csv uses the same fields, so a share is flags
+  over works for the same domain, field and year. Cite OpenAlex (Priem,
+  Piwowar & Orr 2022, arXiv:2205.01833). The selection note above still
+  applies: a rate of *found* problems, not of problems.
+- Each source is credited in its own column or file: Retraction Watch
+  (notices), FORRT's FLoRA and FReD (replications, CC BY 4.0, in data/flora/
+  and data/fred/), the Institute for Replication (reproductions), OpenCitations
+  and OpenAlex (CC0).

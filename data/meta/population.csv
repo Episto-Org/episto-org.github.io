@@ -1,0 +1,2080 @@
+year,domain,field,works,retracted_in_openalex
+1950,health,Medicine,26241,0
+1950,social,Arts and Humanities,25113,0
+1950,social,Social Sciences,18091,0
+1950,life,Agricultural and Biological Sciences,9225,0
+1950,physical,Chemistry,8705,0
+1950,physical,Engineering,8607,0
+1950,physical,Physics and Astronomy,5272,0
+1950,physical,Materials Science,4457,0
+1950,life,"Biochemistry, Genetics and Molecular Biology",4439,0
+1950,physical,Earth and Planetary Sciences,4039,0
+1950,physical,Environmental Science,3393,0
+1950,social,Psychology,3366,0
+1950,social,"Economics, Econometrics and Finance",3187,0
+1950,physical,Mathematics,2961,0
+1950,social,"Business, Management and Accounting",2174,0
+1950,health,Health Professions,2139,0
+1950,life,Immunology and Microbiology,1944,0
+1950,life,Neuroscience,1707,0
+1950,health,Nursing,1544,0
+1950,physical,Chemical Engineering,1272,0
+1950,health,Dentistry,780,0
+1950,life,"Pharmacology, Toxicology and Pharmaceutics",701,0
+1950,physical,Computer Science,688,0
+1950,physical,Energy,654,0
+1950,social,Decision Sciences,391,0
+1950,health,Veterinary,180,0
+1950,,,19492,0
+1951,health,Medicine,27685,0
+1951,social,Arts and Humanities,26886,0
+1951,social,Social Sciences,18462,0
+1951,physical,Chemistry,9821,0
+1951,life,Agricultural and Biological Sciences,9735,0
+1951,physical,Engineering,8710,0
+1951,physical,Physics and Astronomy,5565,0
+1951,physical,Materials Science,5087,0
+1951,life,"Biochemistry, Genetics and Molecular Biology",4652,0
+1951,physical,Earth and Planetary Sciences,4402,0
+1951,physical,Environmental Science,3572,0
+1951,social,"Economics, Econometrics and Finance",3524,0
+1951,physical,Mathematics,3325,0
+1951,social,Psychology,3317,2
+1951,social,"Business, Management and Accounting",2227,0
+1951,health,Health Professions,2214,0
+1951,life,Immunology and Microbiology,2016,0
+1951,life,Neuroscience,1918,0
+1951,health,Nursing,1696,0
+1951,physical,Chemical Engineering,1326,0
+1951,health,Dentistry,1004,0
+1951,physical,Computer Science,789,0
+1951,life,"Pharmacology, Toxicology and Pharmaceutics",692,0
+1951,physical,Energy,663,0
+1951,social,Decision Sciences,386,0
+1951,health,Veterinary,181,0
+1951,,,20316,0
+1952,health,Medicine,28226,0
+1952,social,Arts and Humanities,25632,0
+1952,social,Social Sciences,18492,0
+1952,physical,Chemistry,10809,0
+1952,life,Agricultural and Biological Sciences,10205,0
+1952,physical,Engineering,9565,0
+1952,physical,Physics and Astronomy,5799,0
+1952,physical,Materials Science,5474,0
+1952,life,"Biochemistry, Genetics and Molecular Biology",5361,0
+1952,physical,Earth and Planetary Sciences,4517,0
+1952,social,"Economics, Econometrics and Finance",3971,0
+1952,physical,Environmental Science,3659,0
+1952,physical,Mathematics,3452,0
+1952,social,Psychology,3334,0
+1952,social,"Business, Management and Accounting",2231,0
+1952,health,Health Professions,2184,0
+1952,life,Immunology and Microbiology,2087,0
+1952,life,Neuroscience,2031,0
+1952,health,Nursing,1684,0
+1952,physical,Chemical Engineering,1341,0
+1952,health,Dentistry,873,0
+1952,life,"Pharmacology, Toxicology and Pharmaceutics",853,0
+1952,physical,Energy,852,0
+1952,physical,Computer Science,839,0
+1952,social,Decision Sciences,504,0
+1952,health,Veterinary,168,0
+1952,,,20530,0
+1953,health,Medicine,29340,0
+1953,social,Arts and Humanities,27502,0
+1953,social,Social Sciences,19553,0
+1953,physical,Chemistry,11467,0
+1953,life,Agricultural and Biological Sciences,11239,0
+1953,physical,Engineering,10650,0
+1953,physical,Physics and Astronomy,6289,0
+1953,physical,Materials Science,6031,0
+1953,life,"Biochemistry, Genetics and Molecular Biology",5846,0
+1953,physical,Earth and Planetary Sciences,5049,0
+1953,physical,Environmental Science,4028,0
+1953,social,"Economics, Econometrics and Finance",3862,0
+1953,social,Psychology,3618,0
+1953,physical,Mathematics,3608,0
+1953,life,Immunology and Microbiology,2388,0
+1953,social,"Business, Management and Accounting",2369,0
+1953,life,Neuroscience,2330,0
+1953,health,Health Professions,2179,0
+1953,health,Nursing,1765,0
+1953,physical,Chemical Engineering,1560,0
+1953,health,Dentistry,1095,0
+1953,physical,Computer Science,976,0
+1953,physical,Energy,920,0
+1953,life,"Pharmacology, Toxicology and Pharmaceutics",835,0
+1953,social,Decision Sciences,506,0
+1953,health,Veterinary,158,0
+1953,,,22111,0
+1954,health,Medicine,30893,0
+1954,social,Arts and Humanities,28351,0
+1954,social,Social Sciences,20485,0
+1954,physical,Chemistry,12064,0
+1954,life,Agricultural and Biological Sciences,11636,0
+1954,physical,Engineering,11104,0
+1954,physical,Materials Science,6929,0
+1954,physical,Physics and Astronomy,6764,0
+1954,life,"Biochemistry, Genetics and Molecular Biology",6437,0
+1954,physical,Earth and Planetary Sciences,5265,0
+1954,social,"Economics, Econometrics and Finance",4014,0
+1954,physical,Environmental Science,4002,0
+1954,social,Psychology,3923,0
+1954,physical,Mathematics,3890,0
+1954,social,"Business, Management and Accounting",2449,0
+1954,life,Immunology and Microbiology,2374,0
+1954,life,Neuroscience,2358,0
+1954,health,Health Professions,2196,0
+1954,health,Nursing,1777,0
+1954,physical,Chemical Engineering,1606,0
+1954,health,Dentistry,1087,0
+1954,physical,Energy,1002,0
+1954,physical,Computer Science,985,0
+1954,life,"Pharmacology, Toxicology and Pharmaceutics",887,0
+1954,social,Decision Sciences,624,0
+1954,health,Veterinary,181,0
+1954,,,23735,0
+1955,health,Medicine,32509,0
+1955,social,Arts and Humanities,28907,0
+1955,social,Social Sciences,21520,0
+1955,physical,Chemistry,13159,0
+1955,life,Agricultural and Biological Sciences,11972,0
+1955,physical,Engineering,11365,0
+1955,physical,Materials Science,7134,0
+1955,physical,Physics and Astronomy,7084,0
+1955,life,"Biochemistry, Genetics and Molecular Biology",6990,0
+1955,physical,Earth and Planetary Sciences,5382,0
+1955,physical,Environmental Science,4425,0
+1955,social,"Economics, Econometrics and Finance",4353,0
+1955,physical,Mathematics,4237,0
+1955,social,Psychology,3929,0
+1955,social,"Business, Management and Accounting",2735,0
+1955,life,Neuroscience,2516,0
+1955,life,Immunology and Microbiology,2364,0
+1955,health,Health Professions,2326,0
+1955,physical,Chemical Engineering,1726,0
+1955,health,Nursing,1710,0
+1955,health,Dentistry,1159,0
+1955,life,"Pharmacology, Toxicology and Pharmaceutics",1043,0
+1955,physical,Energy,1022,0
+1955,physical,Computer Science,954,0
+1955,social,Decision Sciences,636,0
+1955,health,Veterinary,191,0
+1955,,,24039,0
+1956,health,Medicine,32274,0
+1956,social,Arts and Humanities,29632,0
+1956,social,Social Sciences,21539,0
+1956,physical,Chemistry,13973,0
+1956,physical,Engineering,13270,0
+1956,life,Agricultural and Biological Sciences,12446,0
+1956,physical,Physics and Astronomy,8150,0
+1956,physical,Materials Science,8098,0
+1956,life,"Biochemistry, Genetics and Molecular Biology",7336,0
+1956,physical,Earth and Planetary Sciences,5591,0
+1956,physical,Environmental Science,4556,0
+1956,physical,Mathematics,4347,0
+1956,social,Psychology,4259,0
+1956,social,"Economics, Econometrics and Finance",4127,0
+1956,social,"Business, Management and Accounting",2690,0
+1956,life,Immunology and Microbiology,2638,0
+1956,life,Neuroscience,2618,0
+1956,health,Health Professions,2252,0
+1956,health,Nursing,1860,0
+1956,physical,Chemical Engineering,1760,0
+1956,physical,Energy,1471,0
+1956,health,Dentistry,1241,0
+1956,physical,Computer Science,1204,0
+1956,life,"Pharmacology, Toxicology and Pharmaceutics",1031,0
+1956,social,Decision Sciences,705,0
+1956,health,Veterinary,177,0
+1956,,,24984,0
+1957,health,Medicine,34837,0
+1957,social,Arts and Humanities,31294,0
+1957,social,Social Sciences,23028,0
+1957,physical,Engineering,14424,0
+1957,physical,Chemistry,14338,0
+1957,life,Agricultural and Biological Sciences,13077,0
+1957,physical,Materials Science,8218,0
+1957,physical,Physics and Astronomy,8097,0
+1957,life,"Biochemistry, Genetics and Molecular Biology",7884,0
+1957,physical,Earth and Planetary Sciences,5657,0
+1957,physical,Environmental Science,4930,0
+1957,social,"Economics, Econometrics and Finance",4561,0
+1957,physical,Mathematics,4444,0
+1957,social,Psychology,4385,0
+1957,life,Neuroscience,2873,0
+1957,social,"Business, Management and Accounting",2852,0
+1957,life,Immunology and Microbiology,2766,0
+1957,health,Health Professions,2466,0
+1957,physical,Chemical Engineering,1834,0
+1957,health,Nursing,1723,0
+1957,physical,Energy,1540,0
+1957,health,Dentistry,1334,0
+1957,physical,Computer Science,1151,0
+1957,life,"Pharmacology, Toxicology and Pharmaceutics",1114,0
+1957,social,Decision Sciences,739,0
+1957,health,Veterinary,198,0
+1957,,,27058,0
+1958,health,Medicine,36212,0
+1958,social,Arts and Humanities,32250,0
+1958,social,Social Sciences,23038,0
+1958,physical,Engineering,15830,0
+1958,physical,Chemistry,15709,0
+1958,life,Agricultural and Biological Sciences,13997,0
+1958,physical,Materials Science,9128,0
+1958,physical,Physics and Astronomy,9093,0
+1958,life,"Biochemistry, Genetics and Molecular Biology",8299,0
+1958,physical,Earth and Planetary Sciences,5966,0
+1958,physical,Environmental Science,4904,0
+1958,physical,Mathematics,4871,0
+1958,social,"Economics, Econometrics and Finance",4725,0
+1958,social,Psychology,4711,0
+1958,life,Neuroscience,3206,0
+1958,social,"Business, Management and Accounting",3100,0
+1958,life,Immunology and Microbiology,2922,0
+1958,health,Health Professions,2701,0
+1958,physical,Chemical Engineering,2030,0
+1958,health,Nursing,1868,0
+1958,physical,Energy,1655,0
+1958,physical,Computer Science,1488,0
+1958,health,Dentistry,1413,0
+1958,life,"Pharmacology, Toxicology and Pharmaceutics",1109,0
+1958,social,Decision Sciences,794,0
+1958,health,Veterinary,224,0
+1958,,,28111,0
+1959,health,Medicine,38494,0
+1959,social,Arts and Humanities,33740,0
+1959,social,Social Sciences,24434,0
+1959,physical,Chemistry,17855,0
+1959,physical,Engineering,16876,0
+1959,life,Agricultural and Biological Sciences,14372,0
+1959,physical,Materials Science,9986,0
+1959,physical,Physics and Astronomy,9690,0
+1959,life,"Biochemistry, Genetics and Molecular Biology",9621,1
+1959,physical,Earth and Planetary Sciences,6656,0
+1959,physical,Environmental Science,5380,0
+1959,physical,Mathematics,5187,0
+1959,social,"Economics, Econometrics and Finance",5138,0
+1959,social,Psychology,4955,0
+1959,life,Neuroscience,3541,0
+1959,social,"Business, Management and Accounting",3365,0
+1959,life,Immunology and Microbiology,3248,0
+1959,health,Health Professions,2606,0
+1959,health,Nursing,1983,0
+1959,physical,Chemical Engineering,1977,0
+1959,physical,Energy,1964,0
+1959,physical,Computer Science,1726,0
+1959,health,Dentistry,1552,0
+1959,life,"Pharmacology, Toxicology and Pharmaceutics",1297,0
+1959,social,Decision Sciences,927,0
+1959,health,Veterinary,212,0
+1959,,,27869,0
+1960,health,Medicine,39760,0
+1960,social,Arts and Humanities,35038,0
+1960,social,Social Sciences,27054,0
+1960,physical,Chemistry,19749,0
+1960,physical,Engineering,18810,0
+1960,life,Agricultural and Biological Sciences,15222,0
+1960,physical,Materials Science,11295,0
+1960,physical,Physics and Astronomy,10832,0
+1960,life,"Biochemistry, Genetics and Molecular Biology",10661,0
+1960,physical,Earth and Planetary Sciences,7158,0
+1960,physical,Mathematics,6064,0
+1960,physical,Environmental Science,6049,0
+1960,social,"Economics, Econometrics and Finance",5316,0
+1960,social,Psychology,5208,0
+1960,life,Neuroscience,3885,0
+1960,social,"Business, Management and Accounting",3463,0
+1960,life,Immunology and Microbiology,3397,0
+1960,health,Health Professions,2806,0
+1960,physical,Chemical Engineering,2252,0
+1960,health,Nursing,2193,0
+1960,physical,Energy,1820,0
+1960,physical,Computer Science,1764,0
+1960,health,Dentistry,1713,0
+1960,life,"Pharmacology, Toxicology and Pharmaceutics",1405,0
+1960,social,Decision Sciences,960,0
+1960,health,Veterinary,264,0
+1960,,,29165,0
+1961,health,Medicine,40885,0
+1961,social,Arts and Humanities,37068,0
+1961,social,Social Sciences,27627,0
+1961,physical,Chemistry,20274,0
+1961,physical,Engineering,19406,0
+1961,life,Agricultural and Biological Sciences,15960,0
+1961,physical,Physics and Astronomy,11352,0
+1961,physical,Materials Science,11248,0
+1961,life,"Biochemistry, Genetics and Molecular Biology",11243,0
+1961,physical,Earth and Planetary Sciences,7745,0
+1961,physical,Environmental Science,6466,0
+1961,physical,Mathematics,6357,0
+1961,social,Psychology,5837,0
+1961,social,"Economics, Econometrics and Finance",5496,0
+1961,life,Neuroscience,4420,0
+1961,social,"Business, Management and Accounting",3671,0
+1961,life,Immunology and Microbiology,3583,0
+1961,health,Health Professions,2846,0
+1961,physical,Chemical Engineering,2415,0
+1961,health,Nursing,2145,0
+1961,physical,Computer Science,2051,0
+1961,physical,Energy,1886,0
+1961,health,Dentistry,1550,0
+1961,life,"Pharmacology, Toxicology and Pharmaceutics",1469,0
+1961,social,Decision Sciences,1058,0
+1961,health,Veterinary,265,0
+1961,,,30339,0
+1962,health,Medicine,42019,0
+1962,social,Arts and Humanities,38789,1
+1962,social,Social Sciences,29799,2
+1962,physical,Chemistry,22245,0
+1962,physical,Engineering,20248,0
+1962,life,Agricultural and Biological Sciences,16648,0
+1962,physical,Materials Science,12997,0
+1962,physical,Physics and Astronomy,12892,0
+1962,life,"Biochemistry, Genetics and Molecular Biology",12169,0
+1962,physical,Earth and Planetary Sciences,8485,0
+1962,physical,Mathematics,6915,0
+1962,physical,Environmental Science,6318,0
+1962,social,Psychology,5760,0
+1962,social,"Economics, Econometrics and Finance",5606,0
+1962,life,Neuroscience,4545,0
+1962,life,Immunology and Microbiology,3969,0
+1962,social,"Business, Management and Accounting",3657,0
+1962,health,Health Professions,2936,0
+1962,physical,Computer Science,2234,0
+1962,physical,Chemical Engineering,2206,0
+1962,physical,Energy,2041,0
+1962,health,Nursing,1928,0
+1962,health,Dentistry,1522,0
+1962,life,"Pharmacology, Toxicology and Pharmaceutics",1494,0
+1962,social,Decision Sciences,1162,0
+1962,health,Veterinary,295,0
+1962,,,31913,19
+1963,health,Medicine,47886,0
+1963,social,Arts and Humanities,42041,0
+1963,social,Social Sciences,30280,0
+1963,physical,Engineering,24434,0
+1963,physical,Chemistry,24103,0
+1963,life,Agricultural and Biological Sciences,17983,0
+1963,physical,Physics and Astronomy,15190,0
+1963,life,"Biochemistry, Genetics and Molecular Biology",14036,0
+1963,physical,Materials Science,13502,0
+1963,physical,Earth and Planetary Sciences,9997,1
+1963,physical,Mathematics,7860,0
+1963,physical,Environmental Science,7019,0
+1963,social,Psychology,6990,0
+1963,social,"Economics, Econometrics and Finance",5574,0
+1963,life,Neuroscience,5340,0
+1963,life,Immunology and Microbiology,4320,0
+1963,social,"Business, Management and Accounting",3931,0
+1963,health,Health Professions,3351,0
+1963,physical,Computer Science,2708,0
+1963,physical,Chemical Engineering,2409,0
+1963,health,Nursing,2130,0
+1963,physical,Energy,1998,0
+1963,life,"Pharmacology, Toxicology and Pharmaceutics",1858,0
+1963,health,Dentistry,1682,0
+1963,social,Decision Sciences,1228,0
+1963,health,Veterinary,378,0
+1963,,,33641,0
+1964,health,Medicine,48454,0
+1964,social,Arts and Humanities,42512,0
+1964,social,Social Sciences,31602,0
+1964,physical,Chemistry,26364,0
+1964,physical,Engineering,24720,0
+1964,life,Agricultural and Biological Sciences,18766,0
+1964,physical,Physics and Astronomy,16380,0
+1964,physical,Materials Science,14699,0
+1964,life,"Biochemistry, Genetics and Molecular Biology",14636,0
+1964,physical,Earth and Planetary Sciences,10780,0
+1964,physical,Mathematics,8746,0
+1964,physical,Environmental Science,7694,0
+1964,social,Psychology,7203,0
+1964,life,Neuroscience,5985,0
+1964,social,"Economics, Econometrics and Finance",5943,0
+1964,life,Immunology and Microbiology,4593,0
+1964,social,"Business, Management and Accounting",4221,0
+1964,health,Health Professions,3866,0
+1964,physical,Computer Science,2928,0
+1964,physical,Chemical Engineering,2455,0
+1964,physical,Energy,2163,0
+1964,health,Nursing,2157,0
+1964,life,"Pharmacology, Toxicology and Pharmaceutics",1842,0
+1964,health,Dentistry,1651,0
+1964,social,Decision Sciences,1389,0
+1964,health,Veterinary,376,0
+1964,,,36352,0
+1965,health,Medicine,49970,0
+1965,social,Arts and Humanities,44042,0
+1965,social,Social Sciences,32829,0
+1965,physical,Chemistry,28323,0
+1965,physical,Engineering,27802,0
+1965,life,Agricultural and Biological Sciences,19634,0
+1965,physical,Physics and Astronomy,18790,0
+1965,physical,Materials Science,15946,0
+1965,life,"Biochemistry, Genetics and Molecular Biology",15924,1
+1965,physical,Earth and Planetary Sciences,11679,0
+1965,physical,Mathematics,9458,0
+1965,social,Psychology,7906,0
+1965,physical,Environmental Science,7843,0
+1965,life,Neuroscience,6459,0
+1965,social,"Economics, Econometrics and Finance",5928,0
+1965,life,Immunology and Microbiology,5018,0
+1965,social,"Business, Management and Accounting",4401,0
+1965,health,Health Professions,3684,0
+1965,physical,Computer Science,3059,0
+1965,physical,Chemical Engineering,2667,0
+1965,physical,Energy,2245,0
+1965,health,Nursing,2225,0
+1965,life,"Pharmacology, Toxicology and Pharmaceutics",2094,0
+1965,health,Dentistry,1689,0
+1965,social,Decision Sciences,1508,0
+1965,health,Veterinary,396,0
+1965,,,34547,0
+1966,health,Medicine,53864,0
+1966,social,Arts and Humanities,43650,0
+1966,social,Social Sciences,34757,0
+1966,physical,Engineering,30227,0
+1966,physical,Chemistry,29683,0
+1966,life,Agricultural and Biological Sciences,20540,1
+1966,physical,Physics and Astronomy,20437,5
+1966,life,"Biochemistry, Genetics and Molecular Biology",17317,0
+1966,physical,Materials Science,16595,0
+1966,physical,Earth and Planetary Sciences,11395,0
+1966,physical,Mathematics,10607,4
+1966,social,Psychology,8372,0
+1966,physical,Environmental Science,8362,0
+1966,life,Neuroscience,7348,0
+1966,social,"Economics, Econometrics and Finance",6497,0
+1966,life,Immunology and Microbiology,5859,0
+1966,social,"Business, Management and Accounting",4702,0
+1966,health,Health Professions,3788,0
+1966,physical,Computer Science,3425,0
+1966,physical,Chemical Engineering,2818,0
+1966,health,Nursing,2435,0
+1966,physical,Energy,2217,0
+1966,life,"Pharmacology, Toxicology and Pharmaceutics",2047,0
+1966,health,Dentistry,1810,0
+1966,social,Decision Sciences,1620,0
+1966,health,Veterinary,389,0
+1966,,,37536,8
+1967,health,Medicine,55246,0
+1967,social,Arts and Humanities,48282,6
+1967,social,Social Sciences,36995,3
+1967,physical,Chemistry,33354,1
+1967,physical,Engineering,31648,2
+1967,physical,Physics and Astronomy,23137,0
+1967,life,Agricultural and Biological Sciences,21211,1
+1967,life,"Biochemistry, Genetics and Molecular Biology",19606,0
+1967,physical,Materials Science,18023,0
+1967,physical,Earth and Planetary Sciences,11870,0
+1967,physical,Mathematics,11671,0
+1967,physical,Environmental Science,9053,0
+1967,social,Psychology,8739,0
+1967,life,Neuroscience,7904,0
+1967,social,"Economics, Econometrics and Finance",7044,0
+1967,life,Immunology and Microbiology,6444,0
+1967,social,"Business, Management and Accounting",4811,1
+1967,physical,Computer Science,3926,1
+1967,health,Health Professions,3868,0
+1967,physical,Chemical Engineering,3174,0
+1967,health,Nursing,2598,0
+1967,physical,Energy,2442,0
+1967,life,"Pharmacology, Toxicology and Pharmaceutics",2291,0
+1967,health,Dentistry,2125,0
+1967,social,Decision Sciences,1834,0
+1967,health,Veterinary,435,0
+1967,,,39608,23
+1968,health,Medicine,57774,1
+1968,social,Arts and Humanities,51520,0
+1968,social,Social Sciences,39802,0
+1968,physical,Chemistry,34927,0
+1968,physical,Engineering,32544,0
+1968,physical,Physics and Astronomy,25135,0
+1968,life,Agricultural and Biological Sciences,21983,0
+1968,life,"Biochemistry, Genetics and Molecular Biology",20430,0
+1968,physical,Materials Science,18419,0
+1968,physical,Earth and Planetary Sciences,12718,0
+1968,physical,Mathematics,12386,0
+1968,social,Psychology,9394,0
+1968,physical,Environmental Science,9373,0
+1968,life,Neuroscience,8379,0
+1968,social,"Economics, Econometrics and Finance",7375,0
+1968,life,Immunology and Microbiology,6187,0
+1968,social,"Business, Management and Accounting",4986,0
+1968,physical,Computer Science,4488,0
+1968,health,Health Professions,3970,0
+1968,physical,Chemical Engineering,3044,0
+1968,health,Nursing,2611,0
+1968,life,"Pharmacology, Toxicology and Pharmaceutics",2542,0
+1968,physical,Energy,2408,0
+1968,health,Dentistry,1994,0
+1968,social,Decision Sciences,1947,0
+1968,health,Veterinary,422,0
+1968,,,40821,0
+1969,health,Medicine,59785,1
+1969,social,Arts and Humanities,44829,0
+1969,social,Social Sciences,38079,0
+1969,physical,Engineering,33610,0
+1969,physical,Chemistry,33030,0
+1969,physical,Physics and Astronomy,25284,0
+1969,life,Agricultural and Biological Sciences,22673,0
+1969,life,"Biochemistry, Genetics and Molecular Biology",22486,0
+1969,physical,Materials Science,18692,0
+1969,physical,Mathematics,13369,0
+1969,physical,Earth and Planetary Sciences,13207,0
+1969,physical,Environmental Science,9684,0
+1969,social,Psychology,9638,0
+1969,life,Neuroscience,9143,0
+1969,social,"Economics, Econometrics and Finance",7524,0
+1969,life,Immunology and Microbiology,6766,0
+1969,social,"Business, Management and Accounting",5261,0
+1969,physical,Computer Science,4774,0
+1969,health,Health Professions,4098,0
+1969,physical,Chemical Engineering,3100,0
+1969,health,Nursing,2840,0
+1969,life,"Pharmacology, Toxicology and Pharmaceutics",2627,0
+1969,physical,Energy,2390,0
+1969,social,Decision Sciences,2076,0
+1969,health,Dentistry,2050,0
+1969,health,Veterinary,503,0
+1969,,,37230,0
+1970,health,Medicine,63254,0
+1970,social,Arts and Humanities,53351,1
+1970,physical,Chemistry,51921,0
+1970,social,Social Sciences,44131,0
+1970,physical,Engineering,36153,0
+1970,physical,Physics and Astronomy,27718,0
+1970,life,Agricultural and Biological Sciences,25540,0
+1970,life,"Biochemistry, Genetics and Molecular Biology",24257,0
+1970,physical,Materials Science,20189,0
+1970,physical,Earth and Planetary Sciences,14659,0
+1970,physical,Mathematics,14397,0
+1970,physical,Environmental Science,11462,0
+1970,social,Psychology,10498,0
+1970,life,Neuroscience,9404,0
+1970,social,"Economics, Econometrics and Finance",7964,0
+1970,life,Immunology and Microbiology,7726,0
+1970,social,"Business, Management and Accounting",5726,0
+1970,physical,Computer Science,5495,0
+1970,health,Health Professions,4716,0
+1970,physical,Chemical Engineering,3553,0
+1970,life,"Pharmacology, Toxicology and Pharmaceutics",3109,0
+1970,health,Nursing,2796,0
+1970,physical,Energy,2478,0
+1970,health,Dentistry,2357,0
+1970,social,Decision Sciences,2199,0
+1970,health,Veterinary,704,0
+1970,,,42711,10
+1971,health,Medicine,64866,0
+1971,physical,Chemistry,54012,0
+1971,social,Arts and Humanities,50703,1
+1971,social,Social Sciences,44148,0
+1971,physical,Engineering,36390,0
+1971,physical,Physics and Astronomy,29890,0
+1971,life,"Biochemistry, Genetics and Molecular Biology",26563,0
+1971,life,Agricultural and Biological Sciences,25198,0
+1971,physical,Materials Science,21591,0
+1971,physical,Mathematics,15156,0
+1971,physical,Earth and Planetary Sciences,14835,0
+1971,physical,Environmental Science,11869,0
+1971,social,Psychology,11559,0
+1971,life,Neuroscience,10085,0
+1971,social,"Economics, Econometrics and Finance",8447,0
+1971,life,Immunology and Microbiology,8306,0
+1971,physical,Computer Science,6311,0
+1971,social,"Business, Management and Accounting",5778,0
+1971,health,Health Professions,4394,0
+1971,physical,Chemical Engineering,3630,0
+1971,life,"Pharmacology, Toxicology and Pharmaceutics",3452,0
+1971,health,Nursing,3064,0
+1971,health,Dentistry,2463,0
+1971,physical,Energy,2457,0
+1971,social,Decision Sciences,2379,0
+1971,health,Veterinary,750,0
+1971,,,42777,0
+1972,health,Medicine,69978,0
+1972,physical,Chemistry,56732,0
+1972,social,Arts and Humanities,52948,0
+1972,social,Social Sciences,46674,0
+1972,physical,Engineering,39371,0
+1972,physical,Physics and Astronomy,32061,0
+1972,life,"Biochemistry, Genetics and Molecular Biology",28443,0
+1972,life,Agricultural and Biological Sciences,26201,0
+1972,physical,Materials Science,24680,0
+1972,physical,Mathematics,16384,0
+1972,physical,Earth and Planetary Sciences,16100,0
+1972,physical,Environmental Science,12811,0
+1972,social,Psychology,11610,0
+1972,life,Neuroscience,10413,0
+1972,social,"Economics, Econometrics and Finance",8864,0
+1972,life,Immunology and Microbiology,8657,0
+1972,physical,Computer Science,6768,0
+1972,social,"Business, Management and Accounting",6354,0
+1972,health,Health Professions,4698,0
+1972,physical,Chemical Engineering,3784,0
+1972,life,"Pharmacology, Toxicology and Pharmaceutics",3582,0
+1972,health,Nursing,3297,0
+1972,physical,Energy,2577,0
+1972,social,Decision Sciences,2559,0
+1972,health,Dentistry,2527,0
+1972,health,Veterinary,929,0
+1972,,,46392,0
+1973,health,Medicine,74604,2
+1973,physical,Chemistry,56422,0
+1973,social,Arts and Humanities,55725,0
+1973,social,Social Sciences,48241,0
+1973,physical,Engineering,39517,0
+1973,physical,Physics and Astronomy,32059,0
+1973,life,"Biochemistry, Genetics and Molecular Biology",29578,2
+1973,life,Agricultural and Biological Sciences,27387,0
+1973,physical,Materials Science,24520,0
+1973,physical,Mathematics,16746,0
+1973,physical,Earth and Planetary Sciences,16235,0
+1973,physical,Environmental Science,12985,0
+1973,social,Psychology,12411,0
+1973,life,Neuroscience,11532,0
+1973,life,Immunology and Microbiology,9398,0
+1973,social,"Economics, Econometrics and Finance",9272,0
+1973,physical,Computer Science,7475,0
+1973,social,"Business, Management and Accounting",6696,0
+1973,health,Health Professions,4586,0
+1973,physical,Chemical Engineering,3784,0
+1973,life,"Pharmacology, Toxicology and Pharmaceutics",3653,0
+1973,health,Nursing,3322,0
+1973,social,Decision Sciences,2832,0
+1973,physical,Energy,2772,0
+1973,health,Dentistry,2658,0
+1973,health,Veterinary,852,0
+1973,,,45623,0
+1974,health,Medicine,76881,1
+1974,social,Arts and Humanities,58239,0
+1974,physical,Chemistry,55613,0
+1974,social,Social Sciences,51254,0
+1974,physical,Engineering,42203,0
+1974,physical,Physics and Astronomy,33423,0
+1974,life,"Biochemistry, Genetics and Molecular Biology",31241,0
+1974,life,Agricultural and Biological Sciences,26922,0
+1974,physical,Materials Science,25321,0
+1974,physical,Mathematics,17490,0
+1974,physical,Earth and Planetary Sciences,16916,0
+1974,physical,Environmental Science,13826,0
+1974,social,Psychology,12473,0
+1974,life,Neuroscience,11841,0
+1974,life,Immunology and Microbiology,9954,0
+1974,social,"Economics, Econometrics and Finance",9522,0
+1974,physical,Computer Science,7731,0
+1974,social,"Business, Management and Accounting",7191,0
+1974,health,Health Professions,5012,0
+1974,life,"Pharmacology, Toxicology and Pharmaceutics",3967,0
+1974,physical,Chemical Engineering,3954,0
+1974,health,Nursing,3541,0
+1974,physical,Energy,3428,0
+1974,social,Decision Sciences,3067,0
+1974,health,Dentistry,2836,0
+1974,health,Veterinary,858,0
+1974,,,47551,0
+1975,health,Medicine,81549,0
+1975,social,Arts and Humanities,61194,0
+1975,physical,Chemistry,55597,0
+1975,social,Social Sciences,53308,0
+1975,physical,Engineering,43510,0
+1975,physical,Physics and Astronomy,32907,0
+1975,life,"Biochemistry, Genetics and Molecular Biology",32333,6
+1975,life,Agricultural and Biological Sciences,28407,0
+1975,physical,Materials Science,24884,0
+1975,physical,Mathematics,17449,0
+1975,physical,Earth and Planetary Sciences,16553,0
+1975,physical,Environmental Science,15264,0
+1975,social,Psychology,13055,0
+1975,life,Neuroscience,12289,1
+1975,life,Immunology and Microbiology,10149,0
+1975,social,"Economics, Econometrics and Finance",9580,0
+1975,physical,Computer Science,8446,0
+1975,social,"Business, Management and Accounting",7335,0
+1975,health,Health Professions,5410,0
+1975,physical,Chemical Engineering,4272,0
+1975,life,"Pharmacology, Toxicology and Pharmaceutics",4038,0
+1975,physical,Energy,3801,0
+1975,health,Nursing,3758,0
+1975,social,Decision Sciences,3091,0
+1975,health,Dentistry,3033,0
+1975,health,Veterinary,907,0
+1975,,,49603,0
+1976,health,Medicine,86973,1
+1976,social,Arts and Humanities,60644,0
+1976,social,Social Sciences,55513,0
+1976,physical,Chemistry,53536,0
+1976,physical,Engineering,44045,0
+1976,physical,Physics and Astronomy,34225,0
+1976,life,"Biochemistry, Genetics and Molecular Biology",32698,1
+1976,life,Agricultural and Biological Sciences,29275,0
+1976,physical,Materials Science,26147,0
+1976,physical,Earth and Planetary Sciences,17912,0
+1976,physical,Mathematics,17563,0
+1976,physical,Environmental Science,15327,0
+1976,social,Psychology,13839,0
+1976,life,Neuroscience,13196,2
+1976,life,Immunology and Microbiology,10958,0
+1976,social,"Economics, Econometrics and Finance",10456,0
+1976,physical,Computer Science,8754,0
+1976,social,"Business, Management and Accounting",8061,0
+1976,health,Health Professions,5370,0
+1976,life,"Pharmacology, Toxicology and Pharmaceutics",4448,0
+1976,physical,Energy,4307,0
+1976,physical,Chemical Engineering,3974,0
+1976,health,Nursing,3808,0
+1976,social,Decision Sciences,3211,0
+1976,health,Dentistry,3000,0
+1976,health,Veterinary,944,0
+1976,,,50347,0
+1977,health,Medicine,95777,2
+1977,social,Arts and Humanities,60489,0
+1977,social,Social Sciences,58170,0
+1977,physical,Chemistry,54835,0
+1977,physical,Engineering,45200,0
+1977,life,"Biochemistry, Genetics and Molecular Biology",35577,0
+1977,physical,Physics and Astronomy,34914,1
+1977,life,Agricultural and Biological Sciences,31070,0
+1977,physical,Materials Science,25441,0
+1977,physical,Earth and Planetary Sciences,19035,0
+1977,physical,Mathematics,17761,0
+1977,physical,Environmental Science,16851,0
+1977,social,Psychology,14232,0
+1977,life,Neuroscience,13871,0
+1977,life,Immunology and Microbiology,11641,0
+1977,social,"Economics, Econometrics and Finance",11218,0
+1977,physical,Computer Science,9852,0
+1977,social,"Business, Management and Accounting",8077,0
+1977,physical,Energy,5717,0
+1977,health,Health Professions,5401,1
+1977,life,"Pharmacology, Toxicology and Pharmaceutics",4826,0
+1977,physical,Chemical Engineering,4214,0
+1977,health,Nursing,4213,0
+1977,social,Decision Sciences,3525,0
+1977,health,Dentistry,3281,0
+1977,health,Veterinary,1107,0
+1977,,,52510,29
+1978,health,Medicine,102206,6
+1978,social,Arts and Humanities,62660,0
+1978,social,Social Sciences,61213,0
+1978,physical,Chemistry,54696,0
+1978,physical,Engineering,49500,1
+1978,life,"Biochemistry, Genetics and Molecular Biology",38649,1
+1978,physical,Physics and Astronomy,35951,0
+1978,life,Agricultural and Biological Sciences,31883,0
+1978,physical,Materials Science,27563,0
+1978,physical,Earth and Planetary Sciences,20606,0
+1978,physical,Environmental Science,18084,0
+1978,physical,Mathematics,18010,2
+1978,life,Neuroscience,15460,0
+1978,social,Psychology,15195,1
+1978,life,Immunology and Microbiology,12058,1
+1978,social,"Economics, Econometrics and Finance",11685,0
+1978,physical,Computer Science,10394,11
+1978,social,"Business, Management and Accounting",8977,0
+1978,physical,Energy,6308,0
+1978,health,Health Professions,5778,0
+1978,life,"Pharmacology, Toxicology and Pharmaceutics",5482,0
+1978,health,Nursing,4277,0
+1978,physical,Chemical Engineering,4217,0
+1978,social,Decision Sciences,3542,0
+1978,health,Dentistry,3330,1
+1978,health,Veterinary,1186,0
+1978,,,53943,7
+1979,health,Medicine,105082,6
+1979,social,Arts and Humanities,64389,0
+1979,social,Social Sciences,63353,0
+1979,physical,Chemistry,56109,0
+1979,physical,Engineering,52008,0
+1979,life,"Biochemistry, Genetics and Molecular Biology",38642,1
+1979,physical,Physics and Astronomy,37469,0
+1979,life,Agricultural and Biological Sciences,33765,0
+1979,physical,Materials Science,27535,0
+1979,physical,Earth and Planetary Sciences,22772,1
+1979,physical,Environmental Science,19534,0
+1979,physical,Mathematics,18781,3
+1979,social,Psychology,16111,0
+1979,life,Neuroscience,15566,0
+1979,life,Immunology and Microbiology,12672,1
+1979,social,"Economics, Econometrics and Finance",12440,0
+1979,physical,Computer Science,10982,0
+1979,social,"Business, Management and Accounting",8860,0
+1979,physical,Energy,6984,0
+1979,health,Health Professions,6498,0
+1979,life,"Pharmacology, Toxicology and Pharmaceutics",5231,0
+1979,health,Nursing,4664,0
+1979,physical,Chemical Engineering,4591,0
+1979,social,Decision Sciences,3430,0
+1979,health,Dentistry,3430,0
+1979,health,Veterinary,1180,0
+1979,,,57538,2
+1980,health,Medicine,114679,9
+1980,social,Arts and Humanities,67042,0
+1980,social,Social Sciences,64669,0
+1980,physical,Chemistry,56070,0
+1980,physical,Engineering,54902,0
+1980,life,"Biochemistry, Genetics and Molecular Biology",41632,3
+1980,physical,Physics and Astronomy,39070,0
+1980,life,Agricultural and Biological Sciences,35280,0
+1980,physical,Materials Science,30541,0
+1980,physical,Earth and Planetary Sciences,22623,0
+1980,physical,Environmental Science,20169,0
+1980,physical,Mathematics,19480,0
+1980,life,Neuroscience,17215,1
+1980,social,Psychology,16278,1
+1980,life,Immunology and Microbiology,13948,1
+1980,social,"Economics, Econometrics and Finance",12837,0
+1980,physical,Computer Science,11840,0
+1980,social,"Business, Management and Accounting",9669,0
+1980,physical,Energy,7716,0
+1980,health,Health Professions,6486,0
+1980,life,"Pharmacology, Toxicology and Pharmaceutics",5939,0
+1980,physical,Chemical Engineering,5038,0
+1980,health,Nursing,4911,0
+1980,social,Decision Sciences,3801,0
+1980,health,Dentistry,3526,0
+1980,health,Veterinary,1183,0
+1980,,,59059,0
+1981,health,Medicine,124599,10
+1981,social,Social Sciences,68514,0
+1981,social,Arts and Humanities,66613,0
+1981,physical,Chemistry,57685,0
+1981,physical,Engineering,57411,0
+1981,life,"Biochemistry, Genetics and Molecular Biology",44478,4
+1981,physical,Physics and Astronomy,40944,0
+1981,life,Agricultural and Biological Sciences,36239,0
+1981,physical,Materials Science,31827,0
+1981,physical,Earth and Planetary Sciences,23188,0
+1981,physical,Environmental Science,21148,0
+1981,physical,Mathematics,19730,2
+1981,life,Neuroscience,18198,0
+1981,social,Psychology,17128,0
+1981,life,Immunology and Microbiology,14623,0
+1981,social,"Economics, Econometrics and Finance",13420,0
+1981,physical,Computer Science,13193,0
+1981,social,"Business, Management and Accounting",9642,0
+1981,physical,Energy,6808,0
+1981,health,Health Professions,6532,0
+1981,life,"Pharmacology, Toxicology and Pharmaceutics",6077,0
+1981,health,Nursing,5432,0
+1981,physical,Chemical Engineering,5150,0
+1981,social,Decision Sciences,3898,1
+1981,health,Dentistry,3782,0
+1981,health,Veterinary,1331,0
+1981,,,60825,0
+1982,health,Medicine,127441,5
+1982,social,Social Sciences,69983,0
+1982,social,Arts and Humanities,68592,0
+1982,physical,Engineering,58378,0
+1982,physical,Chemistry,58044,0
+1982,life,"Biochemistry, Genetics and Molecular Biology",45699,1
+1982,physical,Physics and Astronomy,39952,0
+1982,life,Agricultural and Biological Sciences,37225,0
+1982,physical,Materials Science,31123,0
+1982,physical,Earth and Planetary Sciences,24411,0
+1982,physical,Environmental Science,21316,0
+1982,physical,Mathematics,20825,0
+1982,life,Neuroscience,18422,0
+1982,social,Psychology,17702,0
+1982,life,Immunology and Microbiology,15776,0
+1982,physical,Computer Science,13973,0
+1982,social,"Economics, Econometrics and Finance",13765,0
+1982,social,"Business, Management and Accounting",10499,0
+1982,health,Health Professions,6698,0
+1982,physical,Energy,6520,0
+1982,life,"Pharmacology, Toxicology and Pharmaceutics",6206,0
+1982,health,Nursing,5228,0
+1982,physical,Chemical Engineering,5225,0
+1982,health,Dentistry,4057,0
+1982,social,Decision Sciences,3922,0
+1982,health,Veterinary,1377,0
+1982,,,63342,0
+1983,health,Medicine,133343,8
+1983,social,Social Sciences,72546,0
+1983,social,Arts and Humanities,70995,0
+1983,physical,Engineering,62726,0
+1983,physical,Chemistry,59467,0
+1983,life,"Biochemistry, Genetics and Molecular Biology",47366,3
+1983,physical,Physics and Astronomy,43222,0
+1983,life,Agricultural and Biological Sciences,40037,0
+1983,physical,Materials Science,33022,0
+1983,physical,Earth and Planetary Sciences,24741,0
+1983,physical,Environmental Science,22247,0
+1983,physical,Mathematics,21877,0
+1983,life,Neuroscience,19165,0
+1983,social,Psychology,18546,0
+1983,life,Immunology and Microbiology,15906,1
+1983,physical,Computer Science,15676,0
+1983,social,"Economics, Econometrics and Finance",14933,0
+1983,social,"Business, Management and Accounting",10521,0
+1983,health,Health Professions,6613,0
+1983,life,"Pharmacology, Toxicology and Pharmaceutics",6346,0
+1983,physical,Energy,6193,0
+1983,health,Nursing,5716,0
+1983,physical,Chemical Engineering,5290,0
+1983,health,Dentistry,4283,0
+1983,social,Decision Sciences,4131,0
+1983,health,Veterinary,1593,0
+1983,,,65304,0
+1984,health,Medicine,146483,12
+1984,social,Social Sciences,74800,2
+1984,social,Arts and Humanities,74452,0
+1984,physical,Engineering,66224,0
+1984,physical,Chemistry,61112,0
+1984,life,"Biochemistry, Genetics and Molecular Biology",50156,2
+1984,physical,Physics and Astronomy,44688,0
+1984,life,Agricultural and Biological Sciences,42334,0
+1984,physical,Materials Science,34575,0
+1984,physical,Earth and Planetary Sciences,26556,0
+1984,physical,Environmental Science,23622,0
+1984,physical,Mathematics,22872,0
+1984,life,Neuroscience,19868,0
+1984,social,Psychology,19308,0
+1984,physical,Computer Science,16691,0
+1984,life,Immunology and Microbiology,16568,0
+1984,social,"Economics, Econometrics and Finance",15493,0
+1984,social,"Business, Management and Accounting",11188,0
+1984,health,Health Professions,7272,0
+1984,life,"Pharmacology, Toxicology and Pharmaceutics",6702,0
+1984,physical,Energy,6345,0
+1984,health,Nursing,5941,0
+1984,physical,Chemical Engineering,5421,0
+1984,health,Dentistry,4411,0
+1984,social,Decision Sciences,4408,0
+1984,health,Veterinary,1761,0
+1984,,,68694,7
+1985,health,Medicine,152888,9
+1985,social,Social Sciences,77502,0
+1985,social,Arts and Humanities,75961,0
+1985,physical,Engineering,70005,0
+1985,physical,Chemistry,61226,0
+1985,life,"Biochemistry, Genetics and Molecular Biology",51473,2
+1985,physical,Physics and Astronomy,47038,0
+1985,life,Agricultural and Biological Sciences,42665,0
+1985,physical,Materials Science,36805,0
+1985,physical,Earth and Planetary Sciences,26814,0
+1985,physical,Environmental Science,23590,0
+1985,physical,Mathematics,22696,1
+1985,life,Neuroscience,21415,0
+1985,social,Psychology,19678,0
+1985,physical,Computer Science,18670,0
+1985,life,Immunology and Microbiology,18295,1
+1985,social,"Economics, Econometrics and Finance",16191,0
+1985,social,"Business, Management and Accounting",11872,0
+1985,health,Health Professions,7323,0
+1985,life,"Pharmacology, Toxicology and Pharmaceutics",6873,0
+1985,health,Nursing,6187,0
+1985,physical,Energy,6073,0
+1985,physical,Chemical Engineering,5633,0
+1985,social,Decision Sciences,4820,0
+1985,health,Dentistry,4685,0
+1985,health,Veterinary,1832,0
+1985,,,70178,0
+1986,health,Medicine,161156,4
+1986,social,Social Sciences,79218,2
+1986,social,Arts and Humanities,78119,1
+1986,physical,Engineering,74353,0
+1986,physical,Chemistry,61412,1
+1986,life,"Biochemistry, Genetics and Molecular Biology",54417,1
+1986,physical,Physics and Astronomy,50391,0
+1986,life,Agricultural and Biological Sciences,46287,0
+1986,physical,Materials Science,37567,0
+1986,physical,Earth and Planetary Sciences,28528,0
+1986,physical,Environmental Science,24723,0
+1986,physical,Mathematics,23388,2
+1986,life,Neuroscience,21873,1
+1986,social,Psychology,20968,0
+1986,physical,Computer Science,20704,0
+1986,life,Immunology and Microbiology,18374,4
+1986,social,"Economics, Econometrics and Finance",16458,0
+1986,social,"Business, Management and Accounting",12307,4
+1986,health,Health Professions,7414,0
+1986,life,"Pharmacology, Toxicology and Pharmaceutics",7004,0
+1986,health,Nursing,6740,0
+1986,physical,Energy,6496,0
+1986,physical,Chemical Engineering,5978,0
+1986,social,Decision Sciences,5164,0
+1986,health,Dentistry,4814,0
+1986,health,Veterinary,1900,0
+1986,,,74407,14
+1987,health,Medicine,175742,6
+1987,social,Social Sciences,83900,0
+1987,social,Arts and Humanities,81720,0
+1987,physical,Engineering,78893,9
+1987,physical,Chemistry,63854,0
+1987,life,"Biochemistry, Genetics and Molecular Biology",58391,1
+1987,physical,Physics and Astronomy,54222,0
+1987,life,Agricultural and Biological Sciences,46046,0
+1987,physical,Materials Science,39069,0
+1987,physical,Earth and Planetary Sciences,28986,0
+1987,physical,Environmental Science,25847,0
+1987,physical,Mathematics,24647,23
+1987,physical,Computer Science,23626,0
+1987,life,Neuroscience,22683,2
+1987,social,Psychology,21014,2
+1987,life,Immunology and Microbiology,18983,4
+1987,social,"Economics, Econometrics and Finance",18868,0
+1987,social,"Business, Management and Accounting",13366,0
+1987,health,Health Professions,8469,0
+1987,health,Nursing,7518,0
+1987,life,"Pharmacology, Toxicology and Pharmaceutics",7187,0
+1987,physical,Energy,6063,0
+1987,physical,Chemical Engineering,6019,0
+1987,social,Decision Sciences,5431,0
+1987,health,Dentistry,5206,0
+1987,health,Veterinary,1802,0
+1987,,,77737,12
+1988,health,Medicine,181389,7
+1988,social,Social Sciences,88654,1
+1988,social,Arts and Humanities,86770,0
+1988,physical,Engineering,82018,0
+1988,physical,Chemistry,63836,0
+1988,life,"Biochemistry, Genetics and Molecular Biology",59199,4
+1988,physical,Physics and Astronomy,58589,1
+1988,life,Agricultural and Biological Sciences,48152,0
+1988,physical,Materials Science,41112,0
+1988,physical,Earth and Planetary Sciences,30569,0
+1988,physical,Environmental Science,27336,0
+1988,physical,Computer Science,26863,1
+1988,physical,Mathematics,26165,0
+1988,life,Neuroscience,24219,0
+1988,social,Psychology,22559,0
+1988,life,Immunology and Microbiology,20176,1
+1988,social,"Economics, Econometrics and Finance",18627,0
+1988,social,"Business, Management and Accounting",14601,0
+1988,health,Health Professions,9631,1
+1988,health,Nursing,8491,0
+1988,life,"Pharmacology, Toxicology and Pharmaceutics",8152,0
+1988,physical,Energy,6711,0
+1988,physical,Chemical Engineering,6671,0
+1988,social,Decision Sciences,5797,0
+1988,health,Dentistry,5221,0
+1988,health,Veterinary,1841,0
+1988,,,78964,0
+1989,health,Medicine,192098,19
+1989,social,Social Sciences,94661,1
+1989,social,Arts and Humanities,90170,0
+1989,physical,Engineering,89883,1
+1989,physical,Chemistry,65477,1
+1989,life,"Biochemistry, Genetics and Molecular Biology",63206,9
+1989,physical,Physics and Astronomy,62292,0
+1989,life,Agricultural and Biological Sciences,50748,0
+1989,physical,Materials Science,44109,1
+1989,physical,Earth and Planetary Sciences,30853,0
+1989,physical,Computer Science,29224,0
+1989,physical,Environmental Science,27859,0
+1989,physical,Mathematics,26932,0
+1989,life,Neuroscience,24955,1
+1989,social,Psychology,23140,0
+1989,life,Immunology and Microbiology,21159,6
+1989,social,"Economics, Econometrics and Finance",20671,0
+1989,social,"Business, Management and Accounting",16090,0
+1989,health,Health Professions,9393,0
+1989,health,Nursing,8600,0
+1989,life,"Pharmacology, Toxicology and Pharmaceutics",8047,0
+1989,physical,Chemical Engineering,6826,0
+1989,social,Decision Sciences,6477,0
+1989,physical,Energy,6418,0
+1989,health,Dentistry,5528,0
+1989,health,Veterinary,2172,0
+1989,,,82152,0
+1990,health,Medicine,203181,21
+1990,social,Social Sciences,101083,1
+1990,physical,Engineering,96694,8
+1990,social,Arts and Humanities,94519,0
+1990,life,"Biochemistry, Genetics and Molecular Biology",68269,16
+1990,physical,Chemistry,67207,0
+1990,physical,Physics and Astronomy,65963,0
+1990,life,Agricultural and Biological Sciences,53280,0
+1990,physical,Materials Science,44667,0
+1990,physical,Earth and Planetary Sciences,33600,0
+1990,physical,Computer Science,32406,0
+1990,physical,Environmental Science,30454,0
+1990,physical,Mathematics,28108,0
+1990,life,Neuroscience,27473,3
+1990,social,Psychology,24395,4
+1990,life,Immunology and Microbiology,21590,6
+1990,social,"Economics, Econometrics and Finance",21135,0
+1990,social,"Business, Management and Accounting",17049,1
+1990,health,Health Professions,9544,0
+1990,life,"Pharmacology, Toxicology and Pharmaceutics",9074,0
+1990,health,Nursing,8675,2
+1990,physical,Chemical Engineering,7120,0
+1990,physical,Energy,6768,0
+1990,social,Decision Sciences,6135,0
+1990,health,Dentistry,5528,0
+1990,health,Veterinary,2037,0
+1990,,,83849,5
+1991,health,Medicine,211759,21
+1991,physical,Engineering,104035,3
+1991,social,Social Sciences,103594,0
+1991,social,Arts and Humanities,97558,0
+1991,life,"Biochemistry, Genetics and Molecular Biology",70471,11
+1991,physical,Chemistry,68778,1
+1991,physical,Physics and Astronomy,67721,2
+1991,life,Agricultural and Biological Sciences,53044,1
+1991,physical,Materials Science,50713,0
+1991,physical,Computer Science,35799,0
+1991,physical,Earth and Planetary Sciences,33415,0
+1991,physical,Environmental Science,31830,0
+1991,physical,Mathematics,28967,0
+1991,life,Neuroscience,27553,1
+1991,social,Psychology,24666,1
+1991,life,Immunology and Microbiology,22847,8
+1991,social,"Economics, Econometrics and Finance",21908,0
+1991,social,"Business, Management and Accounting",18038,0
+1991,health,Health Professions,10254,0
+1991,life,"Pharmacology, Toxicology and Pharmaceutics",8993,0
+1991,health,Nursing,8528,0
+1991,physical,Chemical Engineering,7466,0
+1991,physical,Energy,7240,0
+1991,social,Decision Sciences,6550,0
+1991,health,Dentistry,5654,0
+1991,health,Veterinary,2191,0
+1991,,,86297,0
+1992,health,Medicine,219638,20
+1992,social,Social Sciences,107736,1
+1992,physical,Engineering,106607,7
+1992,social,Arts and Humanities,104246,0
+1992,life,"Biochemistry, Genetics and Molecular Biology",73535,9
+1992,physical,Physics and Astronomy,70462,0
+1992,physical,Chemistry,67827,0
+1992,life,Agricultural and Biological Sciences,54007,2
+1992,physical,Materials Science,49910,0
+1992,physical,Computer Science,38224,10
+1992,physical,Environmental Science,33684,1
+1992,physical,Earth and Planetary Sciences,33418,0
+1992,physical,Mathematics,30745,1
+1992,life,Neuroscience,29861,0
+1992,social,Psychology,25994,1
+1992,life,Immunology and Microbiology,22960,4
+1992,social,"Economics, Econometrics and Finance",22745,0
+1992,social,"Business, Management and Accounting",19705,0
+1992,health,Health Professions,10247,0
+1992,health,Nursing,8598,0
+1992,life,"Pharmacology, Toxicology and Pharmaceutics",8217,0
+1992,physical,Chemical Engineering,8165,0
+1992,physical,Energy,7393,0
+1992,social,Decision Sciences,7093,1
+1992,health,Dentistry,6080,0
+1992,health,Veterinary,2237,0
+1992,,,88485,16
+1993,health,Medicine,228632,24
+1993,social,Social Sciences,113125,15
+1993,physical,Engineering,112984,0
+1993,social,Arts and Humanities,104526,11
+1993,life,"Biochemistry, Genetics and Molecular Biology",76193,2
+1993,physical,Physics and Astronomy,73590,2
+1993,physical,Chemistry,69882,1
+1993,life,Agricultural and Biological Sciences,56016,0
+1993,physical,Materials Science,54123,1
+1993,physical,Computer Science,40627,0
+1993,physical,Environmental Science,35459,0
+1993,physical,Earth and Planetary Sciences,35180,0
+1993,physical,Mathematics,31185,5
+1993,life,Neuroscience,28622,0
+1993,social,Psychology,25875,1
+1993,social,"Economics, Econometrics and Finance",23767,2
+1993,life,Immunology and Microbiology,23613,3
+1993,social,"Business, Management and Accounting",20833,0
+1993,health,Health Professions,11051,1
+1993,health,Nursing,9223,0
+1993,life,"Pharmacology, Toxicology and Pharmaceutics",8444,0
+1993,physical,Chemical Engineering,7652,0
+1993,physical,Energy,7543,0
+1993,social,Decision Sciences,7240,4
+1993,health,Dentistry,5925,0
+1993,health,Veterinary,2280,0
+1993,,,91648,18
+1994,health,Medicine,238106,36
+1994,social,Social Sciences,118892,0
+1994,physical,Engineering,114327,1
+1994,social,Arts and Humanities,105956,0
+1994,life,"Biochemistry, Genetics and Molecular Biology",79893,13
+1994,physical,Physics and Astronomy,79459,0
+1994,physical,Chemistry,70651,0
+1994,life,Agricultural and Biological Sciences,56833,1
+1994,physical,Materials Science,54165,0
+1994,physical,Computer Science,42755,0
+1994,physical,Environmental Science,37606,0
+1994,physical,Earth and Planetary Sciences,35535,1
+1994,physical,Mathematics,33174,0
+1994,life,Neuroscience,30505,1
+1994,social,Psychology,27070,0
+1994,social,"Economics, Econometrics and Finance",25189,0
+1994,life,Immunology and Microbiology,23771,5
+1994,social,"Business, Management and Accounting",22287,0
+1994,health,Health Professions,11814,0
+1994,health,Nursing,9638,0
+1994,life,"Pharmacology, Toxicology and Pharmaceutics",8487,0
+1994,physical,Chemical Engineering,8090,0
+1994,physical,Energy,7535,0
+1994,social,Decision Sciences,7358,0
+1994,health,Dentistry,5876,0
+1994,health,Veterinary,2409,0
+1994,,,94272,0
+1995,health,Medicine,261803,39
+1995,social,Social Sciences,128246,3
+1995,physical,Engineering,120432,7
+1995,social,Arts and Humanities,112081,0
+1995,life,"Biochemistry, Genetics and Molecular Biology",84507,15
+1995,physical,Physics and Astronomy,79409,1
+1995,physical,Chemistry,71749,0
+1995,life,Agricultural and Biological Sciences,58553,2
+1995,physical,Materials Science,55606,1
+1995,physical,Computer Science,44601,0
+1995,physical,Environmental Science,41695,0
+1995,physical,Earth and Planetary Sciences,37219,1
+1995,physical,Mathematics,33900,1
+1995,life,Neuroscience,30313,3
+1995,social,Psychology,27950,1
+1995,social,"Economics, Econometrics and Finance",26580,0
+1995,social,"Business, Management and Accounting",25116,0
+1995,life,Immunology and Microbiology,24975,1
+1995,health,Health Professions,12874,0
+1995,physical,Energy,9644,0
+1995,health,Nursing,9489,0
+1995,physical,Chemical Engineering,8752,0
+1995,life,"Pharmacology, Toxicology and Pharmaceutics",8658,0
+1995,social,Decision Sciences,7840,1
+1995,health,Dentistry,6047,0
+1995,health,Veterinary,2494,1
+1995,,,96468,10
+1996,health,Medicine,267478,45
+1996,social,Social Sciences,136286,30
+1996,physical,Engineering,128514,1
+1996,social,Arts and Humanities,114654,23
+1996,life,"Biochemistry, Genetics and Molecular Biology",88633,12
+1996,physical,Physics and Astronomy,83738,2
+1996,physical,Chemistry,76799,1
+1996,life,Agricultural and Biological Sciences,61454,2
+1996,physical,Materials Science,58583,1
+1996,physical,Computer Science,48045,0
+1996,physical,Environmental Science,44130,2
+1996,physical,Earth and Planetary Sciences,38287,1
+1996,physical,Mathematics,34756,0
+1996,life,Neuroscience,33138,1
+1996,social,Psychology,30580,0
+1996,social,"Economics, Econometrics and Finance",28220,6
+1996,social,"Business, Management and Accounting",26136,3
+1996,life,Immunology and Microbiology,25269,3
+1996,health,Health Professions,13364,0
+1996,health,Nursing,9974,1
+1996,physical,Energy,9807,0
+1996,physical,Chemical Engineering,9243,0
+1996,life,"Pharmacology, Toxicology and Pharmaceutics",9103,0
+1996,social,Decision Sciences,8259,1
+1996,health,Dentistry,6779,0
+1996,health,Veterinary,2350,0
+1996,,,102320,38
+1997,health,Medicine,285511,43
+1997,social,Social Sciences,144218,0
+1997,physical,Engineering,130153,1
+1997,social,Arts and Humanities,120349,2
+1997,life,"Biochemistry, Genetics and Molecular Biology",90638,13
+1997,physical,Physics and Astronomy,84099,1
+1997,physical,Chemistry,75789,0
+1997,life,Agricultural and Biological Sciences,60514,4
+1997,physical,Materials Science,60193,2
+1997,physical,Computer Science,50062,1
+1997,physical,Environmental Science,43878,3
+1997,physical,Earth and Planetary Sciences,38700,0
+1997,physical,Mathematics,36499,3
+1997,life,Neuroscience,33850,1
+1997,social,Psychology,30252,0
+1997,social,"Economics, Econometrics and Finance",29012,0
+1997,social,"Business, Management and Accounting",27620,0
+1997,life,Immunology and Microbiology,27251,5
+1997,health,Health Professions,14335,0
+1997,health,Nursing,10880,1
+1997,physical,Energy,9833,0
+1997,physical,Chemical Engineering,9223,0
+1997,social,Decision Sciences,8954,0
+1997,life,"Pharmacology, Toxicology and Pharmaceutics",8729,0
+1997,health,Dentistry,6976,0
+1997,health,Veterinary,2453,0
+1997,,,98717,6
+1998,health,Medicine,302434,77
+1998,social,Social Sciences,151211,7
+1998,physical,Engineering,133287,3
+1998,social,Arts and Humanities,123036,1
+1998,life,"Biochemistry, Genetics and Molecular Biology",94375,12
+1998,physical,Physics and Astronomy,88233,0
+1998,physical,Chemistry,77571,0
+1998,life,Agricultural and Biological Sciences,69616,2
+1998,physical,Materials Science,62228,0
+1998,physical,Computer Science,52910,1
+1998,physical,Environmental Science,46666,0
+1998,physical,Earth and Planetary Sciences,39629,1
+1998,physical,Mathematics,36735,1
+1998,life,Neuroscience,34473,3
+1998,social,Psychology,31916,4
+1998,social,"Economics, Econometrics and Finance",31597,0
+1998,social,"Business, Management and Accounting",29721,0
+1998,life,Immunology and Microbiology,27078,6
+1998,health,Health Professions,14421,3
+1998,health,Nursing,10928,1
+1998,physical,Energy,9623,1
+1998,physical,Chemical Engineering,9295,0
+1998,life,"Pharmacology, Toxicology and Pharmaceutics",9113,0
+1998,social,Decision Sciences,8904,1
+1998,health,Dentistry,6838,0
+1998,health,Veterinary,2666,0
+1998,,,96744,11
+1999,health,Medicine,299582,81
+1999,social,Social Sciences,162772,5
+1999,physical,Engineering,139461,6
+1999,social,Arts and Humanities,131950,13
+1999,life,"Biochemistry, Genetics and Molecular Biology",95756,22
+1999,physical,Physics and Astronomy,90177,0
+1999,physical,Chemistry,83679,1
+1999,physical,Materials Science,64797,4
+1999,life,Agricultural and Biological Sciences,64483,3
+1999,physical,Computer Science,55401,0
+1999,physical,Environmental Science,48313,4
+1999,physical,Earth and Planetary Sciences,39456,1
+1999,physical,Mathematics,38010,1
+1999,social,"Economics, Econometrics and Finance",33730,0
+1999,life,Neuroscience,32931,4
+1999,social,Psychology,32616,3
+1999,social,"Business, Management and Accounting",31891,1
+1999,life,Immunology and Microbiology,25740,6
+1999,health,Health Professions,15602,0
+1999,health,Nursing,11330,2
+1999,social,Decision Sciences,9541,0
+1999,physical,Chemical Engineering,9233,0
+1999,life,"Pharmacology, Toxicology and Pharmaceutics",9138,0
+1999,physical,Energy,9125,0
+1999,health,Dentistry,7002,1
+1999,health,Veterinary,2592,0
+1999,,,100070,9
+2000,health,Medicine,331257,94
+2000,social,Social Sciences,190781,9
+2000,social,Arts and Humanities,165101,3
+2000,physical,Engineering,148766,9
+2000,life,"Biochemistry, Genetics and Molecular Biology",101719,27
+2000,physical,Physics and Astronomy,94025,3
+2000,physical,Chemistry,89089,5
+2000,life,Agricultural and Biological Sciences,70279,6
+2000,physical,Materials Science,67503,7
+2000,physical,Computer Science,58945,2
+2000,physical,Environmental Science,53194,1
+2000,physical,Earth and Planetary Sciences,41117,0
+2000,physical,Mathematics,40816,0
+2000,social,Psychology,39332,2
+2000,life,Neuroscience,36725,6
+2000,social,"Economics, Econometrics and Finance",36392,0
+2000,social,"Business, Management and Accounting",34375,2
+2000,life,Immunology and Microbiology,27186,8
+2000,health,Health Professions,16549,1
+2000,health,Nursing,12021,2
+2000,physical,Chemical Engineering,10292,0
+2000,social,Decision Sciences,10132,0
+2000,physical,Energy,10030,0
+2000,life,"Pharmacology, Toxicology and Pharmaceutics",9544,1
+2000,health,Dentistry,7680,1
+2000,health,Veterinary,2689,0
+2000,,,102827,0
+2001,health,Medicine,347071,125
+2001,social,Social Sciences,193145,5
+2001,social,Arts and Humanities,184658,10
+2001,physical,Engineering,152986,19
+2001,life,"Biochemistry, Genetics and Molecular Biology",105998,44
+2001,physical,Chemistry,99348,8
+2001,physical,Physics and Astronomy,98645,10
+2001,life,Agricultural and Biological Sciences,73330,5
+2001,physical,Materials Science,71304,5
+2001,physical,Computer Science,60829,3
+2001,physical,Environmental Science,53619,0
+2001,physical,Earth and Planetary Sciences,43692,0
+2001,physical,Mathematics,42735,3
+2001,social,Psychology,39506,5
+2001,social,"Economics, Econometrics and Finance",38107,1
+2001,life,Neuroscience,36381,8
+2001,social,"Business, Management and Accounting",36068,3
+2001,life,Immunology and Microbiology,27392,10
+2001,health,Health Professions,18062,3
+2001,health,Nursing,12540,1
+2001,social,Decision Sciences,11417,1
+2001,physical,Chemical Engineering,10598,0
+2001,life,"Pharmacology, Toxicology and Pharmaceutics",9611,0
+2001,physical,Energy,9301,0
+2001,health,Dentistry,8071,4
+2001,health,Veterinary,2757,0
+2001,,,111010,4
+2002,health,Medicine,366395,130
+2002,physical,Engineering,298146,9
+2002,social,Social Sciences,216503,4
+2002,physical,Computer Science,182708,0
+2002,social,Arts and Humanities,178661,0
+2002,physical,Physics and Astronomy,119983,6
+2002,life,"Biochemistry, Genetics and Molecular Biology",115934,101
+2002,physical,Chemistry,103576,6
+2002,physical,Materials Science,81444,12
+2002,life,Agricultural and Biological Sciences,77249,10
+2002,physical,Environmental Science,61245,1
+2002,physical,Earth and Planetary Sciences,49197,4
+2002,physical,Mathematics,48026,5
+2002,social,Psychology,43831,3
+2002,social,"Business, Management and Accounting",42867,5
+2002,social,"Economics, Econometrics and Finance",42607,1
+2002,life,Neuroscience,39635,9
+2002,life,Immunology and Microbiology,29148,9
+2002,health,Health Professions,20467,2
+2002,social,Decision Sciences,15325,2
+2002,health,Nursing,13540,6
+2002,physical,Energy,12110,0
+2002,life,"Pharmacology, Toxicology and Pharmaceutics",11048,1
+2002,physical,Chemical Engineering,10569,0
+2002,health,Dentistry,8899,7
+2002,health,Veterinary,2961,0
+2002,,,115312,1
+2003,health,Medicine,415554,168
+2003,physical,Engineering,243191,15
+2003,social,Social Sciences,226752,8
+2003,social,Arts and Humanities,204284,1
+2003,physical,Computer Science,128826,5
+2003,life,"Biochemistry, Genetics and Molecular Biology",127338,66
+2003,physical,Physics and Astronomy,117696,12
+2003,physical,Chemistry,110186,8
+2003,physical,Materials Science,84609,7
+2003,life,Agricultural and Biological Sciences,84500,12
+2003,physical,Environmental Science,65596,7
+2003,physical,Mathematics,49593,3
+2003,physical,Earth and Planetary Sciences,49030,4
+2003,social,Psychology,47638,5
+2003,social,"Economics, Econometrics and Finance",46164,1
+2003,social,"Business, Management and Accounting",44848,5
+2003,life,Neuroscience,42229,12
+2003,life,Immunology and Microbiology,32135,17
+2003,health,Health Professions,21169,3
+2003,social,Decision Sciences,15197,0
+2003,health,Nursing,14769,5
+2003,physical,Energy,13445,1
+2003,physical,Chemical Engineering,11427,1
+2003,life,"Pharmacology, Toxicology and Pharmaceutics",11385,4
+2003,health,Dentistry,9986,7
+2003,health,Veterinary,3243,0
+2003,,,129087,18
+2004,health,Medicine,458130,199
+2004,social,Social Sciences,244418,20
+2004,social,Arts and Humanities,226428,13
+2004,physical,Engineering,226001,18
+2004,life,"Biochemistry, Genetics and Molecular Biology",134922,99
+2004,physical,Computer Science,119816,6
+2004,physical,Chemistry,118634,12
+2004,physical,Physics and Astronomy,116033,8
+2004,life,Agricultural and Biological Sciences,93063,11
+2004,physical,Materials Science,86273,17
+2004,physical,Environmental Science,67204,4
+2004,social,Psychology,52079,3
+2004,physical,Mathematics,49077,8
+2004,physical,Earth and Planetary Sciences,48580,2
+2004,social,"Business, Management and Accounting",48103,2
+2004,social,"Economics, Econometrics and Finance",47637,2
+2004,life,Neuroscience,44245,13
+2004,life,Immunology and Microbiology,33264,18
+2004,health,Health Professions,24103,9
+2004,health,Nursing,15660,5
+2004,social,Decision Sciences,15411,1
+2004,physical,Energy,13259,1
+2004,life,"Pharmacology, Toxicology and Pharmaceutics",12075,3
+2004,physical,Chemical Engineering,11840,1
+2004,health,Dentistry,10575,12
+2004,health,Veterinary,3539,0
+2004,,,151637,30
+2005,health,Medicine,501131,224
+2005,physical,Engineering,270115,35
+2005,social,Social Sciences,263512,20
+2005,social,Arts and Humanities,193925,7
+2005,physical,Computer Science,151432,11
+2005,life,"Biochemistry, Genetics and Molecular Biology",137611,110
+2005,physical,Chemistry,136401,22
+2005,physical,Physics and Astronomy,129298,16
+2005,physical,Materials Science,104908,23
+2005,life,Agricultural and Biological Sciences,94454,12
+2005,physical,Environmental Science,73840,5
+2005,physical,Earth and Planetary Sciences,56182,2
+2005,physical,Mathematics,54418,10
+2005,social,Psychology,54146,4
+2005,social,"Business, Management and Accounting",53929,2
+2005,social,"Economics, Econometrics and Finance",51301,3
+2005,life,Neuroscience,45491,14
+2005,life,Immunology and Microbiology,34651,18
+2005,health,Health Professions,26973,2
+2005,social,Decision Sciences,17815,1
+2005,health,Nursing,15804,12
+2005,physical,Energy,15024,2
+2005,life,"Pharmacology, Toxicology and Pharmaceutics",13279,7
+2005,physical,Chemical Engineering,13023,2
+2005,health,Dentistry,12878,7
+2005,health,Veterinary,3749,0
+2005,,,154004,12
+2006,health,Medicine,555590,249
+2006,physical,Engineering,294316,47
+2006,social,Social Sciences,283192,18
+2006,social,Arts and Humanities,214362,8
+2006,physical,Computer Science,163497,8
+2006,life,"Biochemistry, Genetics and Molecular Biology",153029,146
+2006,physical,Chemistry,148181,49
+2006,physical,Physics and Astronomy,133479,15
+2006,physical,Materials Science,111644,29
+2006,life,Agricultural and Biological Sciences,103464,24
+2006,physical,Environmental Science,81747,13
+2006,social,Psychology,63763,9
+2006,physical,Mathematics,57536,5
+2006,physical,Earth and Planetary Sciences,57024,6
+2006,social,"Business, Management and Accounting",56319,8
+2006,social,"Economics, Econometrics and Finance",55678,1
+2006,life,Neuroscience,51966,18
+2006,life,Immunology and Microbiology,38895,21
+2006,health,Health Professions,29090,2
+2006,social,Decision Sciences,20028,4
+2006,health,Nursing,17897,15
+2006,physical,Energy,17674,5
+2006,life,"Pharmacology, Toxicology and Pharmaceutics",15850,10
+2006,physical,Chemical Engineering,14213,1
+2006,health,Dentistry,13649,7
+2006,health,Veterinary,4183,0
+2006,,,152008,14
+2007,health,Medicine,581470,273
+2007,social,Arts and Humanities,346635,22
+2007,social,Social Sciences,323815,26
+2007,physical,Engineering,289345,65
+2007,physical,Computer Science,164121,30
+2007,life,"Biochemistry, Genetics and Molecular Biology",154566,138
+2007,physical,Chemistry,144108,165
+2007,physical,Physics and Astronomy,134973,17
+2007,physical,Materials Science,118991,38
+2007,life,Agricultural and Biological Sciences,112934,27
+2007,physical,Environmental Science,86009,18
+2007,social,Psychology,69471,15
+2007,social,"Business, Management and Accounting",67726,34
+2007,social,"Economics, Econometrics and Finance",61574,13
+2007,physical,Mathematics,61390,16
+2007,physical,Earth and Planetary Sciences,60298,8
+2007,life,Neuroscience,52571,25
+2007,life,Immunology and Microbiology,39741,21
+2007,health,Health Professions,30330,7
+2007,social,Decision Sciences,22679,5
+2007,physical,Energy,18828,7
+2007,health,Nursing,18633,6
+2007,life,"Pharmacology, Toxicology and Pharmaceutics",15904,8
+2007,health,Dentistry,15443,14
+2007,physical,Chemical Engineering,14236,1
+2007,health,Veterinary,4349,0
+2007,,,151738,28
+2008,health,Medicine,622625,311
+2008,social,Social Sciences,337235,40
+2008,physical,Engineering,311151,59
+2008,social,Arts and Humanities,238550,17
+2008,physical,Computer Science,176571,31
+2008,life,"Biochemistry, Genetics and Molecular Biology",165613,163
+2008,physical,Chemistry,142562,46
+2008,physical,Physics and Astronomy,137972,16
+2008,physical,Materials Science,125383,27
+2008,life,Agricultural and Biological Sciences,120462,19
+2008,physical,Environmental Science,96424,18
+2008,social,Psychology,73916,13
+2008,social,"Business, Management and Accounting",72185,30
+2008,social,"Economics, Econometrics and Finance",68938,10
+2008,physical,Mathematics,64296,12
+2008,physical,Earth and Planetary Sciences,59835,3
+2008,life,Neuroscience,56006,24
+2008,life,Immunology and Microbiology,43410,32
+2008,health,Health Professions,32651,2
+2008,social,Decision Sciences,25661,12
+2008,physical,Energy,22457,1
+2008,health,Nursing,19800,8
+2008,physical,Chemical Engineering,19593,3
+2008,life,"Pharmacology, Toxicology and Pharmaceutics",16529,9
+2008,health,Dentistry,15793,14
+2008,health,Veterinary,4635,0
+2008,,,176656,22
+2009,health,Medicine,679763,318
+2009,social,Social Sciences,379404,140
+2009,physical,Engineering,325008,160
+2009,social,Arts and Humanities,272979,37
+2009,physical,Computer Science,194420,163
+2009,life,"Biochemistry, Genetics and Molecular Biology",181709,176
+2009,physical,Physics and Astronomy,150111,48
+2009,physical,Chemistry,139415,57
+2009,life,Agricultural and Biological Sciences,129455,38
+2009,physical,Materials Science,119697,50
+2009,physical,Environmental Science,102414,55
+2009,social,Psychology,80145,26
+2009,social,"Business, Management and Accounting",78786,168
+2009,social,"Economics, Econometrics and Finance",75267,106
+2009,physical,Earth and Planetary Sciences,71710,14
+2009,physical,Mathematics,66484,19
+2009,life,Neuroscience,62043,28
+2009,life,Immunology and Microbiology,49429,34
+2009,health,Health Professions,36443,9
+2009,social,Decision Sciences,28479,74
+2009,physical,Energy,25648,5
+2009,health,Nursing,22092,13
+2009,physical,Chemical Engineering,18344,4
+2009,life,"Pharmacology, Toxicology and Pharmaceutics",17811,11
+2009,health,Dentistry,17596,9
+2009,health,Veterinary,5400,1
+2009,,,178067,12
+2010,health,Medicine,722820,365
+2010,social,Social Sciences,441903,435
+2010,physical,Engineering,358965,696
+2010,social,Arts and Humanities,328468,51
+2010,physical,Computer Science,206575,325
+2010,life,"Biochemistry, Genetics and Molecular Biology",190302,207
+2010,physical,Chemistry,155271,47
+2010,physical,Physics and Astronomy,140390,74
+2010,life,Agricultural and Biological Sciences,139356,98
+2010,physical,Materials Science,130742,59
+2010,physical,Environmental Science,110050,150
+2010,social,Psychology,88737,45
+2010,social,"Business, Management and Accounting",85823,250
+2010,social,"Economics, Econometrics and Finance",79851,143
+2010,physical,Mathematics,67027,50
+2010,life,Neuroscience,65693,28
+2010,physical,Earth and Planetary Sciences,64936,38
+2010,life,Immunology and Microbiology,49619,35
+2010,health,Health Professions,39095,13
+2010,social,Decision Sciences,30632,163
+2010,physical,Energy,30448,64
+2010,health,Nursing,22131,8
+2010,health,Dentistry,20339,21
+2010,life,"Pharmacology, Toxicology and Pharmaceutics",19272,18
+2010,physical,Chemical Engineering,16829,14
+2010,health,Veterinary,5886,1
+2010,,,191004,35
+2011,health,Medicine,761503,483
+2011,social,Arts and Humanities,479851,59
+2011,social,Social Sciences,441883,654
+2011,physical,Engineering,400942,618
+2011,physical,Computer Science,214444,156
+2011,life,"Biochemistry, Genetics and Molecular Biology",197127,292
+2011,physical,Chemistry,171020,84
+2011,life,Agricultural and Biological Sciences,149057,212
+2011,physical,Physics and Astronomy,148294,45
+2011,physical,Materials Science,146752,112
+2011,physical,Environmental Science,122031,700
+2011,social,"Business, Management and Accounting",94920,736
+2011,social,Psychology,92894,68
+2011,social,"Economics, Econometrics and Finance",86524,498
+2011,physical,Mathematics,74035,34
+2011,physical,Earth and Planetary Sciences,71773,55
+2011,life,Neuroscience,67054,53
+2011,life,Immunology and Microbiology,51060,63
+2011,health,Health Professions,41119,14
+2011,physical,Energy,37519,87
+2011,social,Decision Sciences,34148,182
+2011,health,Nursing,23967,14
+2011,health,Dentistry,21765,23
+2011,life,"Pharmacology, Toxicology and Pharmaceutics",20339,44
+2011,physical,Chemical Engineering,19345,33
+2011,health,Veterinary,5742,3
+2011,,,181087,14
+2012,health,Medicine,826438,400
+2012,social,Social Sciences,509153,64
+2012,physical,Engineering,428742,167
+2012,social,Arts and Humanities,357524,18
+2012,physical,Computer Science,228992,67
+2012,life,"Biochemistry, Genetics and Molecular Biology",208694,249
+2012,life,Agricultural and Biological Sciences,193041,58
+2012,physical,Chemistry,160130,66
+2012,physical,Materials Science,155674,90
+2012,physical,Physics and Astronomy,153646,45
+2012,physical,Environmental Science,141405,50
+2012,social,"Business, Management and Accounting",114257,41
+2012,social,Psychology,103959,25
+2012,social,"Economics, Econometrics and Finance",98007,18
+2012,physical,Mathematics,75713,36
+2012,physical,Earth and Planetary Sciences,73571,17
+2012,life,Neuroscience,69145,52
+2012,life,Immunology and Microbiology,55199,40
+2012,health,Health Professions,44685,15
+2012,physical,Energy,42371,26
+2012,social,Decision Sciences,35705,24
+2012,health,Nursing,26099,10
+2012,life,"Pharmacology, Toxicology and Pharmaceutics",25200,26
+2012,health,Dentistry,24048,30
+2012,physical,Chemical Engineering,22298,4
+2012,health,Veterinary,6337,0
+2012,,,197934,18
+2013,health,Medicine,874391,476
+2013,social,Social Sciences,586749,70
+2013,physical,Engineering,454579,299
+2013,social,Arts and Humanities,399874,27
+2013,physical,Computer Science,235643,51
+2013,life,"Biochemistry, Genetics and Molecular Biology",217613,291
+2013,physical,Chemistry,186375,48
+2013,life,Agricultural and Biological Sciences,168620,74
+2013,physical,Materials Science,159522,99
+2013,physical,Physics and Astronomy,157726,41
+2013,physical,Environmental Science,147475,46
+2013,social,"Business, Management and Accounting",117330,34
+2013,social,Psychology,116569,22
+2013,social,"Economics, Econometrics and Finance",101625,15
+2013,physical,Earth and Planetary Sciences,81738,13
+2013,physical,Mathematics,80747,30
+2013,life,Neuroscience,74791,72
+2013,life,Immunology and Microbiology,57685,43
+2013,health,Health Professions,48796,11
+2013,physical,Energy,48571,22
+2013,social,Decision Sciences,38620,25
+2013,health,Nursing,27766,19
+2013,health,Dentistry,26238,24
+2013,life,"Pharmacology, Toxicology and Pharmaceutics",24511,18
+2013,physical,Chemical Engineering,22269,10
+2013,health,Veterinary,6813,5
+2013,,,211976,36
+2014,health,Medicine,918852,744
+2014,social,Social Sciences,654276,67
+2014,social,Arts and Humanities,579661,29
+2014,physical,Engineering,497891,147
+2014,physical,Computer Science,250652,91
+2014,life,"Biochemistry, Genetics and Molecular Biology",223046,375
+2014,life,Agricultural and Biological Sciences,188685,91
+2014,physical,Chemistry,172338,56
+2014,physical,Materials Science,170437,136
+2014,physical,Physics and Astronomy,161773,45
+2014,physical,Environmental Science,158160,85
+2014,social,"Business, Management and Accounting",126987,17
+2014,social,Psychology,122673,26
+2014,social,"Economics, Econometrics and Finance",105939,8
+2014,physical,Mathematics,88940,26
+2014,physical,Earth and Planetary Sciences,87187,22
+2014,life,Neuroscience,75971,56
+2014,life,Immunology and Microbiology,59839,45
+2014,physical,Energy,55183,22
+2014,health,Health Professions,52236,11
+2014,social,Decision Sciences,42452,8
+2014,health,Dentistry,30235,22
+2014,health,Nursing,29051,10
+2014,life,"Pharmacology, Toxicology and Pharmaceutics",25322,24
+2014,physical,Chemical Engineering,24486,15
+2014,health,Veterinary,7064,8
+2014,,,232024,32
+2015,health,Medicine,981276,624
+2015,social,Social Sciences,672809,88
+2015,physical,Engineering,530198,196
+2015,social,Arts and Humanities,484678,34
+2015,physical,Computer Science,258244,104
+2015,life,Agricultural and Biological Sciences,228677,91
+2015,life,"Biochemistry, Genetics and Molecular Biology",228304,417
+2015,physical,Environmental Science,181362,55
+2015,physical,Materials Science,180832,123
+2015,physical,Chemistry,180164,61
+2015,physical,Physics and Astronomy,166153,29
+2015,social,"Business, Management and Accounting",139244,24
+2015,social,Psychology,125857,27
+2015,social,"Economics, Econometrics and Finance",113928,28
+2015,physical,Earth and Planetary Sciences,92245,22
+2015,physical,Mathematics,87366,45
+2015,life,Neuroscience,76336,53
+2015,life,Immunology and Microbiology,66867,52
+2015,physical,Energy,60308,29
+2015,health,Health Professions,56303,6
+2015,social,Decision Sciences,42412,18
+2015,health,Dentistry,32691,14
+2015,health,Nursing,31169,17
+2015,life,"Pharmacology, Toxicology and Pharmaceutics",27658,26
+2015,physical,Chemical Engineering,26101,6
+2015,health,Veterinary,7327,1
+2015,,,261490,36
+2016,health,Medicine,1023779,597
+2016,social,Social Sciences,787799,110
+2016,social,Arts and Humanities,567107,40
+2016,physical,Engineering,551384,257
+2016,physical,Computer Science,268074,129
+2016,life,Agricultural and Biological Sciences,256603,81
+2016,life,"Biochemistry, Genetics and Molecular Biology",238669,416
+2016,physical,Environmental Science,226338,65
+2016,physical,Chemistry,188739,66
+2016,physical,Materials Science,186178,115
+2016,physical,Physics and Astronomy,172720,61
+2016,social,"Business, Management and Accounting",154590,40
+2016,social,Psychology,135534,26
+2016,social,"Economics, Econometrics and Finance",122181,41
+2016,physical,Earth and Planetary Sciences,108546,28
+2016,physical,Mathematics,92137,18
+2016,life,Neuroscience,77102,57
+2016,life,Immunology and Microbiology,70176,52
+2016,physical,Energy,64996,36
+2016,health,Health Professions,59710,20
+2016,social,Decision Sciences,45957,23
+2016,health,Dentistry,33480,28
+2016,health,Nursing,32191,12
+2016,physical,Chemical Engineering,30468,14
+2016,life,"Pharmacology, Toxicology and Pharmaceutics",29857,31
+2016,health,Veterinary,7577,0
+2016,,,366502,15
+2017,health,Medicine,1091083,790
+2017,social,Social Sciences,903733,93
+2017,social,Arts and Humanities,699044,36
+2017,physical,Engineering,598118,251
+2017,life,Agricultural and Biological Sciences,291528,92
+2017,physical,Computer Science,286385,194
+2017,life,"Biochemistry, Genetics and Molecular Biology",243855,661
+2017,physical,Environmental Science,219137,59
+2017,physical,Materials Science,191023,136
+2017,social,"Business, Management and Accounting",180194,19
+2017,physical,Chemistry,176481,76
+2017,physical,Physics and Astronomy,170960,49
+2017,social,Psychology,154079,37
+2017,social,"Economics, Econometrics and Finance",136272,22
+2017,physical,Earth and Planetary Sciences,109353,25
+2017,physical,Mathematics,96969,44
+2017,life,Neuroscience,93510,90
+2017,physical,Energy,70505,50
+2017,life,Immunology and Microbiology,68985,57
+2017,health,Health Professions,64806,20
+2017,social,Decision Sciences,49828,64
+2017,health,Dentistry,37698,26
+2017,health,Nursing,33888,20
+2017,physical,Chemical Engineering,32643,20
+2017,life,"Pharmacology, Toxicology and Pharmaceutics",32485,31
+2017,health,Veterinary,8918,0
+2017,,,279800,15
+2018,health,Medicine,1151696,953
+2018,social,Social Sciences,942716,136
+2018,physical,Engineering,658128,437
+2018,social,Arts and Humanities,617757,23
+2018,life,Agricultural and Biological Sciences,326756,95
+2018,physical,Computer Science,319937,416
+2018,physical,Environmental Science,258060,65
+2018,life,"Biochemistry, Genetics and Molecular Biology",257358,864
+2018,physical,Materials Science,197742,149
+2018,social,"Business, Management and Accounting",197690,59
+2018,physical,Physics and Astronomy,182102,35
+2018,physical,Chemistry,176677,75
+2018,social,Psychology,172958,39
+2018,social,"Economics, Econometrics and Finance",143356,24
+2018,physical,Earth and Planetary Sciences,120960,40
+2018,physical,Mathematics,101744,23
+2018,life,Neuroscience,84531,68
+2018,physical,Energy,79834,55
+2018,life,Immunology and Microbiology,72433,63
+2018,health,Health Professions,70202,42
+2018,social,Decision Sciences,55232,77
+2018,health,Dentistry,41841,21
+2018,health,Nursing,36304,13
+2018,life,"Pharmacology, Toxicology and Pharmaceutics",33178,57
+2018,physical,Chemical Engineering,31655,22
+2018,health,Veterinary,9175,1
+2018,,,312227,47
+2019,health,Medicine,1224061,1069
+2019,social,Social Sciences,1025662,163
+2019,physical,Engineering,700881,403
+2019,social,Arts and Humanities,595865,72
+2019,life,Agricultural and Biological Sciences,384574,119
+2019,physical,Computer Science,346522,499
+2019,physical,Environmental Science,275377,130
+2019,life,"Biochemistry, Genetics and Molecular Biology",268090,1097
+2019,social,"Business, Management and Accounting",223920,68
+2019,physical,Materials Science,207929,173
+2019,physical,Chemistry,179806,128
+2019,physical,Physics and Astronomy,178137,47
+2019,social,Psychology,174178,39
+2019,social,"Economics, Econometrics and Finance",152810,41
+2019,physical,Earth and Planetary Sciences,130545,33
+2019,physical,Mathematics,103945,43
+2019,life,Neuroscience,88518,81
+2019,physical,Energy,85720,77
+2019,life,Immunology and Microbiology,79303,77
+2019,health,Health Professions,77077,74
+2019,social,Decision Sciences,59333,99
+2019,health,Dentistry,42418,16
+2019,health,Nursing,40449,10
+2019,life,"Pharmacology, Toxicology and Pharmaceutics",36266,61
+2019,physical,Chemical Engineering,32906,42
+2019,health,Veterinary,9197,3
+2019,,,467858,52
+2020,health,Medicine,1410289,1292
+2020,social,Social Sciences,1200943,370
+2020,physical,Engineering,737264,957
+2020,social,Arts and Humanities,654454,58
+2020,life,Agricultural and Biological Sciences,414336,214
+2020,physical,Computer Science,364347,1166
+2020,life,"Biochemistry, Genetics and Molecular Biology",340311,1057
+2020,physical,Environmental Science,333525,188
+2020,social,"Business, Management and Accounting",249517,143
+2020,physical,Materials Science,242272,261
+2020,social,Psychology,204247,63
+2020,physical,Chemistry,199438,272
+2020,physical,Physics and Astronomy,184359,55
+2020,social,"Economics, Econometrics and Finance",168116,75
+2020,physical,Earth and Planetary Sciences,146252,56
+2020,physical,Mathematics,124649,74
+2020,life,Neuroscience,94084,108
+2020,physical,Energy,93976,110
+2020,health,Health Professions,85486,102
+2020,life,Immunology and Microbiology,80781,63
+2020,social,Decision Sciences,63568,129
+2020,health,Dentistry,50466,29
+2020,health,Nursing,43765,10
+2020,life,"Pharmacology, Toxicology and Pharmaceutics",42837,68
+2020,physical,Chemical Engineering,36828,46
+2020,health,Veterinary,10548,2
+2020,,,676119,33
+2021,health,Medicine,1425828,1922
+2021,social,Social Sciences,1237085,897
+2021,social,Arts and Humanities,840762,112
+2021,physical,Engineering,776391,1452
+2021,life,Agricultural and Biological Sciences,442486,358
+2021,physical,Computer Science,398539,1968
+2021,physical,Environmental Science,355551,437
+2021,life,"Biochemistry, Genetics and Molecular Biology",302420,794
+2021,social,"Business, Management and Accounting",275417,411
+2021,social,Psychology,221073,142
+2021,physical,Materials Science,217472,331
+2021,physical,Chemistry,182758,179
+2021,physical,Physics and Astronomy,178498,66
+2021,social,"Economics, Econometrics and Finance",176407,194
+2021,physical,Earth and Planetary Sciences,160531,90
+2021,physical,Mathematics,125522,118
+2021,physical,Energy,98538,186
+2021,life,Neuroscience,94814,140
+2021,health,Health Professions,84826,206
+2021,life,Immunology and Microbiology,77115,71
+2021,social,Decision Sciences,68598,327
+2021,health,Dentistry,53552,53
+2021,health,Nursing,44935,43
+2021,life,"Pharmacology, Toxicology and Pharmaceutics",43872,75
+2021,physical,Chemical Engineering,36341,82
+2021,health,Veterinary,11288,6
+2021,,,581232,12
+2022,health,Medicine,1434418,3557
+2022,social,Social Sciences,1238590,1489
+2022,physical,Engineering,789655,1666
+2022,life,"Biochemistry, Genetics and Molecular Biology",725649,960
+2022,social,Arts and Humanities,609710,223
+2022,life,Agricultural and Biological Sciences,524023,376
+2022,physical,Computer Science,426025,2741
+2022,physical,Environmental Science,416783,433
+2022,social,"Business, Management and Accounting",305060,495
+2022,social,Psychology,223189,183
+2022,physical,Materials Science,222276,387
+2022,physical,Physics and Astronomy,180723,110
+2022,social,"Economics, Econometrics and Finance",180190,310
+2022,physical,Chemistry,179849,116
+2022,physical,Earth and Planetary Sciences,158913,73
+2022,physical,Mathematics,120411,140
+2022,physical,Energy,105398,206
+2022,life,Neuroscience,92294,183
+2022,health,Health Professions,90849,276
+2022,life,Immunology and Microbiology,79258,137
+2022,social,Decision Sciences,72690,395
+2022,health,Dentistry,53541,82
+2022,life,"Pharmacology, Toxicology and Pharmaceutics",47552,124
+2022,health,Nursing,45101,90
+2022,physical,Chemical Engineering,37700,80
+2022,health,Veterinary,11017,4
+2022,,,544724,9
+2023,health,Medicine,1494131,1326
+2023,social,Social Sciences,1321703,433
+2023,social,Arts and Humanities,937947,79
+2023,physical,Engineering,850942,978
+2023,life,Agricultural and Biological Sciences,615688,290
+2023,physical,Computer Science,487882,1325
+2023,physical,Environmental Science,460545,310
+2023,social,"Business, Management and Accounting",353686,246
+2023,life,"Biochemistry, Genetics and Molecular Biology",292724,296
+2023,social,Psychology,236288,84
+2023,physical,Materials Science,231813,315
+2023,social,"Economics, Econometrics and Finance",194424,246
+2023,physical,Physics and Astronomy,191957,112
+2023,physical,Chemistry,184271,85
+2023,physical,Earth and Planetary Sciences,148825,52
+2023,life,Immunology and Microbiology,119354,70
+2023,physical,Mathematics,118776,71
+2023,physical,Energy,111776,166
+2023,health,Health Professions,97517,121
+2023,life,Neuroscience,97119,79
+2023,social,Decision Sciences,79506,337
+2023,health,Dentistry,56222,41
+2023,health,Nursing,49431,21
+2023,life,"Pharmacology, Toxicology and Pharmaceutics",49393,59
+2023,physical,Chemical Engineering,38801,55
+2023,health,Veterinary,11743,2
+2023,,,519651,11
+2024,health,Medicine,1572531,1354
+2024,social,Social Sciences,1380548,517
+2024,physical,Engineering,938904,1101
+2024,life,Agricultural and Biological Sciences,799211,333
+2024,social,Arts and Humanities,688852,90
+2024,physical,Computer Science,556666,1459
+2024,social,"Business, Management and Accounting",388277,360
+2024,physical,Environmental Science,354438,313
+2024,life,"Biochemistry, Genetics and Molecular Biology",286717,301
+2024,physical,Materials Science,254892,349
+2024,social,Psychology,251190,115
+2024,physical,Physics and Astronomy,203846,86
+2024,social,"Economics, Econometrics and Finance",200822,294
+2024,physical,Chemistry,147923,104
+2024,physical,Earth and Planetary Sciences,133959,57
+2024,physical,Energy,127519,216
+2024,physical,Mathematics,122529,57
+2024,health,Health Professions,109715,123
+2024,life,Neuroscience,103570,68
+2024,life,Immunology and Microbiology,87203,60
+2024,social,Decision Sciences,86884,194
+2024,health,Dentistry,61947,43
+2024,life,"Pharmacology, Toxicology and Pharmaceutics",54188,57
+2024,health,Nursing,50322,14
+2024,physical,Chemical Engineering,43917,29
+2024,health,Veterinary,12981,1
+2024,,,523135,21
+2025,health,Medicine,1743063,1051
+2025,life,Agricultural and Biological Sciences,1628310,150
+2025,social,Social Sciences,1558545,254
+2025,physical,Engineering,1043874,434
+2025,social,Arts and Humanities,744946,58
+2025,physical,Computer Science,684062,570
+2025,physical,Environmental Science,525167,148
+2025,social,"Business, Management and Accounting",446662,127
+2025,life,"Biochemistry, Genetics and Molecular Biology",316579,232
+2025,social,Psychology,285468,67
+2025,physical,Materials Science,283690,142
+2025,physical,Earth and Planetary Sciences,278560,26
+2025,physical,Physics and Astronomy,244304,44
+2025,social,"Economics, Econometrics and Finance",228799,71
+2025,physical,Chemistry,170041,53
+2025,physical,Energy,142900,82
+2025,physical,Mathematics,138767,33
+2025,health,Health Professions,122791,78
+2025,life,Neuroscience,119278,65
+2025,social,Decision Sciences,100646,83
+2025,life,Immunology and Microbiology,96077,40
+2025,health,Dentistry,69741,24
+2025,life,"Pharmacology, Toxicology and Pharmaceutics",60039,38
+2025,health,Nursing,55876,27
+2025,physical,Chemical Engineering,47749,32
+2025,health,Veterinary,16262,2
+2025,,,1549347,10
+2026,life,Agricultural and Biological Sciences,3231727,50
+2026,health,Medicine,2012652,308
+2026,social,Social Sciences,1858420,90
+2026,physical,Engineering,1171798,153
+2026,physical,Computer Science,1028555,116
+2026,physical,Environmental Science,1018596,58
+2026,social,Arts and Humanities,930416,19
+2026,social,"Business, Management and Accounting",519971,44
+2026,physical,Physics and Astronomy,488511,57
+2026,physical,Earth and Planetary Sciences,428193,21
+2026,life,"Biochemistry, Genetics and Molecular Biology",417777,52
+2026,social,Psychology,343358,25
+2026,physical,Materials Science,311733,69
+2026,social,"Economics, Econometrics and Finance",302455,12
+2026,physical,Mathematics,262677,30
+2026,physical,Chemistry,224599,20
+2026,physical,Energy,154667,30
+2026,health,Health Professions,149250,8
+2026,life,Neuroscience,146583,15
+2026,life,Immunology and Microbiology,146088,17
+2026,social,Decision Sciences,137819,17
+2026,life,"Pharmacology, Toxicology and Pharmaceutics",82077,9
+2026,health,Dentistry,77062,9
+2026,health,Nursing,64508,6
+2026,physical,Chemical Engineering,51705,7
+2026,health,Veterinary,14626,0
+2026,,,3831918,7

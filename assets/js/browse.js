@@ -118,6 +118,7 @@ function item(r, f) {
       r.p ? h('span', { class: 'tag' }, `Cites ${r.p} flagged paper${r.p === 1 ? '' : 's'}`) : null,
       r.src.includes('community') ? h('span', { class: 'badge' }, 'Community flag') : null,
       r.src.includes('flora') ? h('span', { class: 'badge' }, 'Replication (FLoRA)') : null,
+      r.src.includes('i4r') ? h('span', { class: 'badge' }, 'Reproduction (I4R)') : null,
     ),
   );
 }

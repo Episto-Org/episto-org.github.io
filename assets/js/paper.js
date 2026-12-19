@@ -2,8 +2,9 @@
 
 import { logicMap } from './logicmap.js';
 import { h, $, clear, severityChip, severityLabel, getParams, status } from './dom.js';
-import { loadPaper, loadTaxonomy, taxonomyLookup, loadIndex, loadReplications } from './data.js';
+import { loadPaper, loadTaxonomy, taxonomyLookup, loadIndex, loadReplications, loadReproductions } from './data.js';
 import { TIER_LABEL, recordLine, reportLink, proposeUrl, sizesLine } from './candidates.js';
+import { neighbourhood } from './neighbourhood.js';
 
 const IF_YOU_CITE = {
   critical: 'Do not rely on this work for the flagged finding.',
@@ -46,6 +47,7 @@ function decisionLine(f) {
     const verb = f.status === 'withdrawn' ? 'Withdrawn after dispute' : 'Verified';
     return `${verb}: ${f.votesHolds} of ${f.panel} reviewers found the flag holds · round ${f.round} · ${f.decided}`;
   }
+  if (f.source === 'i4r') return `Reproduction report by the Institute for Replication${f.decided ? ` · ${f.decided}` : ''} · read from the report's summary, imported, not decided by a panel`;
   if (f.source === 'flora') return `Failed to replicate, recorded by FORRT's FLoRA (CC BY 4.0)${f.decided ? ` · first failed report ${f.decided}` : ''} · imported, not decided by a panel`;
   return `Official notice, recorded by Retraction Watch${f.decided ? ` · ${f.decided}` : ''}`;
 }
@@ -56,7 +58,7 @@ function flagCard(f, lookup) {
   const card = h('article', { class: `card sev-${f.severity}${withdrawn ? ' withdrawn' : ''}` });
   card.append(
     h('div', { class: 'result-head' }, severityChip(f.severity), withdrawn ? h('span', { class: 'badge' }, 'Withdrawn') : null,
-      h('span', { class: 'badge' }, f.source === 'community' ? 'Community flag' : f.source === 'flora' ? 'Replication (FLoRA)' : 'Official notice')),
+      h('span', { class: 'badge' }, f.source === 'community' ? 'Community flag' : f.source === 'flora' ? 'Replication (FLoRA)' : f.source === 'i4r' ? 'Reproduction (I4R)' : 'Official notice')),
     h('h3', null, `${type?.category.label ?? f.category} › `, h('a', { href: `guide.html#${f.key}`, title: type?.description }, type?.label ?? f.key)),
     h('p', null, f.summary),
   );
@@ -125,7 +127,18 @@ async function init() {
   const doiOf = (x) => (x.startsWith('doi:') ? x.slice(4) : null);
   const replications = await loadReplications().catch(() => null);
   const rep = replications?.papers[doiOf(paper?.id ?? id) ?? ''] ?? null;
-  if (!paper && rep) {
+  const reproductions = await loadReproductions().catch(() => null);
+  const i4r = reproductions?.papers[doiOf(paper?.id ?? id) ?? ''] ?? null;
+  const i4rSection = () => (i4r ? [
+    h('h2', null, 'Reproduction reports'),
+    h('ul', null, i4r.map((x) => h('li', null, `${x.label}: `, h('a', { href: x.url, rel: 'noopener noreferrer' }, `I4R discussion paper ${x.number}`), x.year ? ` (${x.year})` : ''))),
+    h('p', { class: 'hint' }, 'From the ', h('a', { href: 'https://i4replication.org/', rel: 'noopener noreferrer' }, 'Institute for Replication'), ". Episto's reading of each report's summary; follow the link to read the report."),
+  ] : []);
+  if (!paper && (rep || i4r)) {
+    if (!rep) {
+      clear(root).append(h('h1', null, doiOf(id)), h('p', null, 'Not flagged: no retraction, official notice or verified flag.'), ...i4rSection());
+      return;
+    }
     document.title = `${rep.title ?? doiOf(id)} · Episto`;
     clear(root).append(
       h('h1', null, rep.title ?? doiOf(id)),
@@ -133,6 +146,7 @@ async function init() {
       rep.tier === 'supported' ? h('p', null, h('span', { class: 'chip chip-replicated' }, 'Replicated'), ' Not flagged: no retraction, official notice or verified flag.')
         : h('p', null, 'Not flagged: no retraction, official notice or verified flag.'),
       ...replicationSection(doiOf(id), rep),
+      ...i4rSection(),
     );
     return;
   }
@@ -156,6 +170,17 @@ async function init() {
   const active = paper.flags.filter((f) => f.status !== 'withdrawn');
   const withdrawn = paper.flags.filter((f) => f.status === 'withdrawn');
   if (paper.severity) root.append(h('p', null, 'Overall: ', severityChip(paper.severity)));
+  const map = neighbourhood({
+    builds: paper.propagated,
+    reports: [
+      ...(rep?.reports ?? []).map(([rid, v, year, title]) => ({ href: reportLink(rid) ?? '#', kind: v === 'failed' ? 'failed' : v === 'successful' || v === 'robust' || v === 'reproducible' ? 'holds' : 'other', label: `${VERDICT[v] ?? v}: ${title || rid}${year ? ` (${year})` : ''} (FORRT FLoRA)`, text: `${VERDICT[v] ?? v}${year ? ` ${year}` : ''}` })),
+      ...(i4r ?? []).map((x) => ({ href: x.url, kind: x.reading === 'failed' || x.reading === 'not-robust' ? 'failed' : x.reading === 'holds' ? 'holds' : 'other', label: `${x.label}: I4R discussion paper ${x.number}`, text: `I4R ${x.number}` })),
+    ],
+    // From the paper's own year: earlier citing dates are errors in the links.
+    years: (paper.citations?.years ?? []).filter(([y]) => !paper.year || y >= paper.year),
+    notice: paper.citations?.notice ?? null,
+  });
+  if (map) root.append(h('h2', null, 'Its neighbourhood'), map);
   if (active.length) {
     root.append(h('h2', null, `${active.length} flag${active.length === 1 ? '' : 's'}`));
     for (const f of active) root.append(flagCard(f, lookup));
@@ -172,6 +197,7 @@ async function init() {
     for (const f of withdrawn) root.append(flagCard(f, lookup));
   }
   if (rep) root.append(...replicationSection(paper.doi, rep));
+  root.append(...i4rSection());
   if (paper.citations?.total) {
     const c = paper.citations;
     root.append(

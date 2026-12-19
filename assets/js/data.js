@@ -47,7 +47,7 @@ export async function loadIndex() {
 /** The checker's list plus the browse fields a, j, dm, f, src, w, dt. */
 export async function loadBrowse() {
   const [index, raw, rawIndex] = await Promise.all([loadIndex(), json('browse.json'), json('index.json')]);
-  const sources = [[1, 'retraction-watch'], [2, 'community'], [4, 'flora']];
+  const sources = [[1, 'retraction-watch'], [2, 'community'], [4, 'flora'], [8, 'i4r']];
   index.papers.forEach((r, n) => {
     const [a, j, dm, f, src, w, dt] = raw.rows[n];
     Object.assign(r, {
@@ -79,6 +79,16 @@ export async function loadCites(doi) {
 export async function loadReplications() {
   try {
     return await json('flora/replications.json');
+  } catch (e) {
+    if (/\(404\)/.test(e.message)) return null;
+    throw e;
+  }
+}
+
+/** I4R reproduction reports by lower-case DOI, or null when the build has none. */
+export async function loadReproductions() {
+  try {
+    return await json('i4r/reports.json');
   } catch (e) {
     if (/\(404\)/.test(e.message)) return null;
     throw e;

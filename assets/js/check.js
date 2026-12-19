@@ -4,7 +4,7 @@ import { parseReferences } from '../lib/refparse.js';
 import { createIndex, matchReference } from '../lib/match.js';
 import { toCsv } from '../lib/csv.js';
 import { h, $, clear, severityChip, severityLabel, download, status } from './dom.js';
-import { loadIndex, loadTaxonomy, taxonomyLookup, parseFlagKey, loadCites, loadReplications } from './data.js';
+import { loadIndex, loadTaxonomy, taxonomyLookup, parseFlagKey, loadCites, loadReplications, loadReproductions } from './data.js';
 import { recordLine } from './candidates.js';
 
 const RANK = { critical: 3, major: 2, caution: 1, propagated: 0 };
@@ -82,10 +82,11 @@ async function run(event) {
     if (r.cites?.length) r.severity = 'propagated';
   }));
   // Replications on record (FLoRA): a note beside the reference, never a flag.
-  const replications = await loadReplications().catch(() => null);
+  const [replications, reproductions] = await Promise.all([loadReplications().catch(() => null), loadReproductions().catch(() => null)]);
   for (const r of lastResults) {
     const doi = r.ref.doi ?? r.row?.d ?? null;
     r.replication = doi ? replications?.papers[doi] ?? null : null;
+    r.reproduction = doi ? reproductions?.papers[doi] ?? null : null;
   }
   render();
 }
@@ -101,7 +102,7 @@ function render() {
   for (const r of results) if (r.severity) counts[r.severity]++;
   const replicated = results.filter((r) => !r.severity && r.replication?.tier === 'supported').length;
   const flagged = results.filter((r) => r.severity);
-  const onRecord = results.filter((r) => r.severity || r.replication);
+  const onRecord = results.filter((r) => r.severity || r.replication || r.reproduction);
   const noDoi = results.filter((r) => !r.ref.doi).length;
 
   clear($('#summary')).append(
@@ -155,6 +156,9 @@ function resultItem(r) {
     const doi = r.ref.doi ?? r.row.d;
     li.append(h('p', { class: 'note replication' }, h('a', { href: paperUrl({ i: `doi:${doi}` }) }, 'Replication record'),
       `: ${recordLine(r.replication.counts)} (FORRT FLoRA).`));
+  }
+  if (r.reproduction) {
+    li.append(h('p', { class: 'note' }, 'Reproduction report (I4R): ', r.reproduction.flatMap((x, k) => [k ? '; ' : '', h('a', { href: x.url, rel: 'noopener noreferrer' }, x.label)]), '.'));
   }
   return li;
 }
