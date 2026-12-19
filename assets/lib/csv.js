@@ -54,10 +54,12 @@ export function parseCsvObjects(text) {
 // A cell starting with one of these is run as a formula by spreadsheet
 // programs, which lets a crafted title execute in someone's spreadsheet.
 const FORMULA_START = /^[=+\-@\t\r]/;
+// A plain negative number is data, not a formula, and must read back as one.
+const NEGATIVE_NUMBER = /^-(\d+(\.\d*)?|\.\d+)([eE][-+]?\d+)?$/;
 
 function cell(value) {
   let s = value === null || value === undefined ? '' : String(value);
-  if (FORMULA_START.test(s)) s = "'" + s;
+  if (FORMULA_START.test(s) && !NEGATIVE_NUMBER.test(s)) s = "'" + s;
   if (/[",\n\r]/.test(s)) s = '"' + s.replace(/"/g, '""') + '"';
   return s;
 }

@@ -59,5 +59,6 @@ selection. Prevalence needs a random sample: Episto projects draw one.
   applies: a rate of *found* problems, not of problems.
 - Each source is credited in its own column or file: Retraction Watch
   (notices), FORRT's FLoRA and FReD (replications, CC BY 4.0, in data/flora/
-  and data/fred/), the Institute for Replication (reproductions), OpenCitations
-  and OpenAlex (CC0).
+  and data/fred/), the Reproducibility Project: Cancer Biology (cancer
+  biology effects, CC BY 4.0, in data/rpcb/), the Institute for Replication
+  (reproductions), OpenCitations and OpenAlex (CC0).

@@ -98,6 +98,16 @@ async function relatedList(ids) {
 
 const VERDICT = { successful: 'Replicated', failed: 'Failed to replicate', mixed: 'Mixed', flawed: 'Replicated, with a claimed artefact', robust: 'Robust', reproducible: 'Reproduced from the data', robustness_challenge: 'Robustness challenged', computational_issue: 'Not reproduced from the data', uninformative: 'No clear result' };
 
+/** Credit for the sample and effect sizes beside the reports: FReD, RPCB or both. */
+function sizesCredit(reports) {
+  const used = new Set(reports.flatMap((x) => (x[5] ?? []).map((e) => e[6] ?? 'fred')));
+  const parts = [];
+  if (used.has('fred')) parts.push('FReD, the FORRT Replication Database (CC BY 4.0)');
+  if (used.has('rpcb')) parts.push(['the ', h('a', { href: 'https://osf.io/e5nvr/', rel: 'noopener noreferrer' }, 'Reproducibility Project: Cancer Biology'), ' (Center for Open Science and Science Exchange, CC BY 4.0)']);
+  if (!parts.length) return '';
+  return [', with sample and effect sizes from ', parts[0], parts[1] ? [' and ', parts[1]] : ''];
+}
+
 /** The replication record, from FLoRA: a neutral block apart from the flags. */
 function replicationSection(doi, r) {
   return [
@@ -110,8 +120,8 @@ function replicationSection(doi, r) {
     r.queue ? h('p', null, h('a', { href: proposeUrl('member/propose.html', doi, r) }, 'Propose a flag from these replications')) : null,
     h('p', { class: 'hint' }, 'From FLoRA, the FORRT Library of Reproduction and Replication Attempts (',
       h('a', { href: 'https://forrt.org/', rel: 'noopener noreferrer' }, 'FORRT'), ', ', h('a', { href: 'https://doi.org/10.5281/zenodo.24461022', rel: 'noopener noreferrer' }, 'doi:10.5281/zenodo.24461022'),
-      ', CC BY 4.0)', r.reports.some((x) => x[5]) ? [', with sample and effect sizes from FReD, the FORRT Replication Database (CC BY 4.0)'] : '', '.'),
-  ];
+      ', CC BY 4.0)', sizesCredit(r.reports), '.'),
+  ].filter(Boolean); // append() would print a null as text
 }
 
 async function init() {

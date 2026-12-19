@@ -1,0 +1,189 @@
+effect_uid,paper,doi_o,doi_r,description,n_o,n_r,es_type,es_value_o,es_value_r,expected,observed,p_o,p_r
+RPCB-1.2.1.1,1,10.1038/nature09144,10.7554/elife.51019,DU145 cell proliferation between siLuc and siPTEN,6,10,Cohen's d,15.55022,0.2433831,Positive,Null-positive,1.41E-07,0.7054361
+RPCB-1.2.2.1,1,10.1038/nature09144,10.7554/elife.51019,DU145 cell proliferation between siLuc and siPTENP1,6,10,Cohen's d,6.153975,1.728561,Positive,Positive,0.0001439379,0.0147371
+RPCB-1.2.3.1,1,10.1038/nature09144,10.7554/elife.51019,DU145 cell proliferation between siLuc and siPTEN+siPTENP1,6,10,Cohen's d,23.24239,1.832289,Positive,Positive,5.95E-09,0.01050397
+RPCB-1.2.4.1,1,10.1038/nature09144,10.7554/elife.51019,DU145 cell proliferation between siPTEN+siPTENP1 and siPTEN,6,10,Cohen's d,7.692164,1.588906,Positive,Positive,2.95E-05,0.02309614
+RPCB-1.2.5.1,1,10.1038/nature09144,10.7554/elife.51019,DU145 cell proliferation between siPTEN+siPTENP1 and siPTENP1,6,10,Cohen's d,17.08841,0.1037272,Positive,Null-positive,6.72E-08,0.8717794
+RPCB-1.3.1.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN mRNA expression between siLuc and siPTEN,6,10,Glass' delta,3.550201,2.113865,Positive,Positive,0.01991732,0.001698913
+RPCB-1.3.2.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN mRNA expression between siLuc and siPTENP1,6,10,Glass' delta,2.485944,0.3524805,Positive,Null-positive,0.03834298,0.5797451
+RPCB-1.3.3.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN mRNA expression between siLuc and siPTEN+siPTENP1,6,10,Glass' delta,3.240964,2.056528,Positive,Positive,0.02393541,0.002616336
+RPCB-1.3.4.1,1,10.1038/nature09144,10.7554/elife.51019,PTENP1 mRNA expression between siLuc and siPTEN,6,10,Cohen's d,3.514033,0.5172411,Positive,Null-positive,0.01260772,0.4371327
+RPCB-1.3.5.1,1,10.1038/nature09144,10.7554/elife.51019,PTENP1 mRNA expression between siLuc and siPTENP1,6,10,Cohen's d,5.702851,2.245365,Positive,Positive,0.00221037,0.007506881
+RPCB-1.3.6.1,1,10.1038/nature09144,10.7554/elife.51019,PTENP1 mRNA expression between siLuc and siPTEN+siPTENP1,6,10,Cohen's d,3.27789,1.616828,Positive,Positive,0.01593591,0.03383443
+RPCB-1.4.1.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN protein expression between siLuc and siPTEN,unknown,10,Cliff's delta,,1,Positive,Positive,,0.007936508
+RPCB-1.4.2.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN protein expression between siLuc and siPTENP1,unknown,10,Cliff's delta,,0.68,Positive,Null-positive,,0.0952381
+RPCB-1.4.3.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN protein expression between siLuc and siPTEN+siPTENP1,unknown,10,Cliff's delta,,1,Positive,Positive,,0.007936508
+RPCB-1.4.4.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN protein expression between siPTEN+siPTENP1 and siPTEN,unknown,10,Cliff's delta,,0.52,Positive,Null-positive,,0.2222222
+RPCB-1.4.5.1,1,10.1038/nature09144,10.7554/elife.51019,PTEN protein expression between siPTEN+siPTENP1 and siPTENP1,unknown,10,Cliff's delta,,1,Positive,Positive,,0.007936508
+RPCB-1.5.1.1,1,10.1038/nature09144,10.7554/elife.51019,PTENP1 mRNA expression between pCMV and PTEN 3'UTR,6,6,Cohen's d,4.57509,-0.3733547,Positive,Null-negative,0.004981447,0.6712144
+RPCB-1.6.1.1,1,10.1038/nature09144,10.7554/elife.51019,DU145 cell proliferation between pCMV and PTEN 3'UTR,6,6,Cohen's d,16.21008,7.551127,Positive,Positive,3.80E-05,0.000759987
+RPCB-5.1.1.1,5,10.1038/nature09557,10.7554/elife.73430,Tie2 expression in GSC83 vs HMVEC cells,4,5,Cohen's d,83.68295,2.516912,Positive,Positive,6.61E-06,0.03997007
+RPCB-5.1.2.1,5,10.1038/nature09557,10.7554/elife.73430,Tie2 expression in U87MG vs HMVEC cells,4,6,Cohen's d,84.78352,2.501615,Positive,Positive,6.36E-06,0.02797935
+RPCB-5.1.3.1,5,10.1038/nature09557,10.7554/elife.73430,Tie2 expression in GSC83 vs U87MG cells,4,5,Cohen's d,1.100569,-0.01529775,Null,Null-negative,0.4291293,0.9872779
+RPCB-6.1.1.1,6,10.1038/nature09208,10.7554/elife.73430,Colony number of GNAO1-WT HMEC cells vs GNAO1-R243H HMEC cells,4,6,Cohen's d,6.409596,4.317946,Positive,Positive,0.02348687,0.006135204
+RPCB-7.1.1.1,7,10.1016/j.cell.2009.12.040,10.7554/elife.73430,"pERK levels in A375 cells treated with vehicle vs all three drug treatments (PD184352, sorafenib, and SB590885)",unknown,12,Cliff's delta,,0.9259259,Positive,Positive,,0.009090909
+RPCB-7.1.2.1,7,10.1016/j.cell.2009.12.040,10.7554/elife.73430,pERK levels in D04 cells treated with vehicle vs PD184352 and sorafenib,unknown,9,Cliff's delta,,1,Positive,Positive,,0.02380952
+RPCB-7.1.3.1,7,10.1016/j.cell.2009.12.040,10.7554/elife.73430,pERK levels in D04 cells treated with vehicle vs SB590885,unknown,6,Cliff's delta,,0.1111111,Positive,Null-positive,,0.1
+RPCB-8.1.1.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,IC50 values of PLX4720 A375 cells vs PLX4720 HCT116 and MeWo cells,unknown,12,,,,Positive,Positive,,
+RPCB-8.1.2.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,IC50 values of GDC-0879 A375 cells vs GDC-0879 HCT116 and MeWo cells,unknown,12,,,,Positive,Positive,,
+RPCB-8.1.3.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,IC50 values of PD0325901 A375 cells vs PLX4720 and GDC-0879 A375 cells,unknown,12,,,,Null,Null,,
+RPCB-8.1.4.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,IC50 values of PD0325901 HCT116 cells vs PLX4720 and GDC-0879 HCT116 cells,unknown,12,,,,Positive,Positive,,
+RPCB-8.1.5.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,IC50 values of PD0325901 MeWo cells vs PLX4720 and GDC-0879 MeWo cells,unknown,12,,,,Positive,Positive,,
+RPCB-8.2.1.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,pMEK/MEK levels between -shBRAF and +shBRAF cells treated with PLX4720,unknown,42,Cohen's d,,-0.02204385,Null,Null-negative,,0.9432336
+RPCB-8.2.2.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,pMEK/MEK levels between -shCRAF and +shCRAF cells treated with PLX4720,unknown,42,Cohen's d,,1.128866,Positive,Positive,,0.0004538276
+RPCB-8.2.3.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,pMEK/MEK levels between -shBRAF and +shBRAF cells treated with GDC-0879,unknown,42,Cliff's delta,,0.4058957,Null,Positive,,0.02424242
+RPCB-8.2.4.1,8,10.1038/nature08833,10.1101/2021.11.30.470372,pMEK/MEK levels between -shCRAF and +shCRAF cells treated with GDC-0879,unknown,42,Cliff's delta,,0.1201814,Positive,Null-positive,,0.5046649
+RPCB-9.1.1.1,9,10.1038/ncb2048,10.7554/elife.45426,CD133 expression between TOP-GFPlow vs TOP-GFPhigh (450 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.1.2,9,10.1038/ncb2048,10.7554/elife.45426,CD133 expression between TOP-GFPlow vs TOP-GFPhigh (CSC1 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.1.3,9,10.1038/ncb2048,10.7554/elife.45426,CD133 expression between TOP-GFPlow vs TOP-GFPhigh (Co100 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.2.1,9,10.1038/ncb2048,10.7554/elife.45426,CD24 expression between TOP-GFPlow vs TOP-GFPhigh (450 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.2.2,9,10.1038/ncb2048,10.7554/elife.45426,CD24 expression between TOP-GFPlow vs TOP-GFPhigh (CSC1 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.2.3,9,10.1038/ncb2048,10.7554/elife.45426,CD24 expression between TOP-GFPlow vs TOP-GFPhigh (Co100 culture),unknown,1,,,,Positive,Null,,
+RPCB-9.1.3.1,9,10.1038/ncb2048,10.7554/elife.45426,CD29 expression between TOP-GFPlow vs TOP-GFPhigh (450 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.3.2,9,10.1038/ncb2048,10.7554/elife.45426,CD29 expression between TOP-GFPlow vs TOP-GFPhigh (CSC1 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.3.3,9,10.1038/ncb2048,10.7554/elife.45426,CD29 expression between TOP-GFPlow vs TOP-GFPhigh (Co100 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.4.1,9,10.1038/ncb2048,10.7554/elife.45426,CD44 expression between TOP-GFPlow vs TOP-GFPhigh (450 culture),unknown,1,,,,Positive,Negative,,
+RPCB-9.1.4.2,9,10.1038/ncb2048,10.7554/elife.45426,CD44 expression between TOP-GFPlow vs TOP-GFPhigh (CSC1 culture),unknown,1,,,,Positive,Negative,,
+RPCB-9.1.4.3,9,10.1038/ncb2048,10.7554/elife.45426,CD44 expression between TOP-GFPlow vs TOP-GFPhigh (Co100 culture),unknown,1,,,,Positive,Negative,,
+RPCB-9.1.5.1,9,10.1038/ncb2048,10.7554/elife.45426,CD166 expression between TOP-GFPlow vs TOP-GFPhigh (450 culture),unknown,1,,,,Positive,Null,,
+RPCB-9.1.5.2,9,10.1038/ncb2048,10.7554/elife.45426,CD166 expression between TOP-GFPlow vs TOP-GFPhigh (CSC1 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.1.5.3,9,10.1038/ncb2048,10.7554/elife.45426,CD166 expression between TOP-GFPlow vs TOP-GFPhigh (Co100 culture),unknown,1,,,,Positive,Positive,,
+RPCB-9.2.1.1,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPhigh (450 culture),18,18,Cohen's d,1.936373,1.65152,Positive,Positive,8.23E-04,2.94E-03
+RPCB-9.2.1.2,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPhigh (CSC1 culture),18,18,Cohen's d,1.936373,0.8364359,Positive,Null-positive,8.23E-04,0.09503275
+RPCB-9.2.1.3,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPhigh (Co100 culture),18,18,Cohen's d,1.936373,1.003911,Positive,Positive,8.23E-04,0.04907748
+RPCB-9.2.2.1,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPlow + HGF (450 culture),18,18,Cohen's d,1.808879,0.5176725,Positive,Null-positive,1.45E-03,0.2883907
+RPCB-9.2.2.2,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPlow + HGF (CSC1 culture),18,18,Cohen's d,1.808879,0.2291823,Positive,Null-positive,1.45E-03,0.6334389
+RPCB-9.2.2.3,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPlow + HGF (Co100 culture),18,18,Cohen's d,1.808879,1.198008,Positive,Positive,1.45E-03,0.02178034
+RPCB-9.2.3.1,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPlow + MFCM (450 culture),18,18,Cohen's d,1.804444,0.5470018,Positive,Null-positive,1.48E-03,0.2629216
+RPCB-9.2.3.2,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPlow + MFCM (CSC1 culture),18,18,Cohen's d,1.804444,0.7962237,Positive,Null-positive,1.48E-03,0.1105999
+RPCB-9.2.3.3,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow vs TOP-GFPlow + MFCM (Co100 culture),18,18,Cohen's d,1.804444,1.551303,Positive,Positive,1.48E-03,4.61E-03
+RPCB-9.2.4.1,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow + HGF vs TOP-GFPlow + HGF + PHA (450 culture),18,18,Cohen's d,1.814815,0.2739886,Positive,Null-positive,1.42E-03,0.5691919
+RPCB-9.2.4.2,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow + HGF vs TOP-GFPlow + HGF + PHA (CSC1 culture),18,18,Cohen's d,1.814815,0.5994567,Positive,Null-positive,1.42E-03,2.22E-01
+RPCB-9.2.4.3,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow + HGF vs TOP-GFPlow + HGF + PHA (Co100 culture),18,18,Cohen's d,1.814815,0.8763851,Positive,Null-positive,1.42E-03,0.08150512
+RPCB-9.2.5.1,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow + MFCM vs TOP-GFPlow + MFCM + PHA (450 culture),18,18,Cohen's d,1.45847,0.4652233,Positive,Null-positive,6.97E-03,3.38E-01
+RPCB-9.2.5.2,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow + MFCM vs TOP-GFPlow + MFCM + PHA (CSC1 culture),18,18,Cohen's d,1.45847,0.7230303,Positive,Null-positive,6.97E-03,1.45E-01
+RPCB-9.2.5.3,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPlow + MFCM vs TOP-GFPlow + MFCM + PHA (Co100 culture),18,18,Cohen's d,1.45847,1.407293,Positive,Positive,6.97E-03,8.74E-03
+RPCB-9.2.6.1,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPwhole vs TOP-GFPwhole + PHA (450 culture),18,18,Cohen's d,0.1510626,-1.471981,Null,Negative,0.7527726,6.56E-03
+RPCB-9.2.6.2,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPwhole vs TOP-GFPwhole + PHA (CSC1 culture),18,18,Cohen's d,0.1510626,1.793741,Null,Positive,0.7527726,1.56E-03
+RPCB-9.2.6.3,9,10.1038/ncb2048,10.7554/elife.45426,Clonogenic frequency between TOP-GFPwhole vs TOP-GFPwhole + PHA (Co100 culture),18,18,Cohen's d,0.1510626,-1.469347,Null,Negative,0.7527726,6.64E-03
+RPCB-9.3.1.1,9,10.1038/ncb2048,10.7554/elife.45426,Tumorigenicity frequency between TOP-GFPlow vs TOP-GFPhigh (450 culture),7,8,Cohen's d,1.072384,-0.16,Positive,Null-negative,2.19E-01,0.8284997
+RPCB-9.3.2.1,9,10.1038/ncb2048,10.7554/elife.45426,Tumorigenicity frequency between TOP-GFPlow vs TOP-GFPlow + MFCM (450 culture),8,8,Cohen's d,1.127193,0.8191387,Positive,Null-positive,1.62E-01,0.2907067
+RPCB-12.2.1.1,12,10.1038/nature09627,10.7554/elife.73430,IC50 values of A375 cells vs HT29/OUMS-23 cells,unknown,6,Cohen's d,,4.816496,Positive,Positive,,0.004131484
+RPCB-12.2.2.1,12,10.1038/nature09627,10.7554/elife.73430,IC50 values of A375 cells vs RPMI-7951 cells,unknown,6,,,,Positive,Positive,,
+RPCB-12.3.1.1,12,10.1038/nature09627,10.7554/elife.73430,pMEK levels in RPMI-7951 cells treated with MAP3K8 inhibitor (20 uM) compared to DMSO (mu=1),unknown,8,Cohen's d,,-1.000118,Positive,Negative,,0.02545134
+RPCB-12.3.2.1,12,10.1038/nature09627,10.7554/elife.73430,pERK levels in RPMI-7951 cells treated with MAP3K8 inhibitor (20 uM) compared to DMSO (mu=1),unknown,8,Cohen's d,,-0.9381665,Positive,Negative,,0.03277309
+RPCB-15.1.1.1,15,10.1126/science.1183057,10.7554/elife.17584,DOX accumulation in prostate tumor tissue of DOX+PBS vs DOX+iRGD,6,8,Glass' delta,7.409639,-0.3177959,Positive,Null-negative,0.0154218,0.7365876
+RPCB-15.2.1.1,15,10.1126/science.1183057,10.7554/elife.17584,Tumor weight of DOX+PBS vs DOX+iRGD,20,14,Glass' delta,1.610345,0.2240333,Positive,Null-positive,0.0005879201,0.825914
+RPCB-15.2.2.1,15,10.1126/science.1183057,10.7554/elife.17584,"Percent body weight shift of PBS, DOX+PBS, DOX+iRGD",30,21,Cohen's d,0.1047,0.764,Null,Null-positive,0.9525123,0.2333175
+RPCB-15.3.1.1,15,10.1126/science.1183057,10.7554/elife.17584,Prostate tumor apoptotic index of DOX+PBS vs DOX+iRGD,20,12,Cohen's d,2.298168,0.2512344,Positive,Null-positive,2.10E-05,0.669649
+RPCB-16.1.1.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,Linear regression slopes of isocitrate-dependent NADPH production assay of wild-type IDH2 vs vector control,6,14,Cliff's delta,,1,Positive,Positive,,0.0005827506
+RPCB-16.1.2.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,Linear regression slopes of isocitrate-dependent NADPH production assay of R172K mutant IDH2 vs vector control,6,14,Cliff's delta,,0.5102041,Null,Null-positive,,0.1282051
+RPCB-16.1.3.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,Linear regression slopes of alpha-ketoglutarate-dependent NADPH consumption assay of wild-type IDH2 vs vector control,6,14,Glass' delta,,0.1273816,Null,Null-positive,,0.7750359
+RPCB-16.1.4.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,Linear regression slopes of alpha-ketoglutarate-dependent NADPH consumption assay of R172K mutant IDH2 vs vector control,6,14,Glass' delta,,8.311091,Positive,Positive,,0.000576582
+RPCB-16.2.1.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,2HG levels of R172K mutant IDH2 vs largest value observed in control/WT IDH2 cells,unknown,10,Cohen's d,,6.912087,Positive,Positive,,4.14E-09
+RPCB-16.3.1.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,2HG levels of R132C mutant IDH1 vs largest value observed in WT IDH,5,4,Cohen's d,8.404241,2.234498,Positive,Positive,4.72E-05,0.02087446
+RPCB-16.3.2.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,2HG levels of R172K mutant IDH2 vs largest value observed in WT IDH,9,4,Cohen's d,6.745624,4.595493,Positive,Positive,3.71E-08,0.002723826
+RPCB-16.3.3.1,16,10.1016/j.ccr.2010.01.020,10.7554/elife.26030,2HG levels of R132C mutant IDH1 or R172K mutant IDH2 vs largest value observed in WT IDH,14,8,Cohen's d,4.361155,3.086355,Positive,Positive,4.86E-10,5.20E-05
+RPCB-19.1.1.1,19,10.1016/j.cell.2011.08.017,10.7554/elife.21253,Relative MYC expression of MM.1S cells harvested 1 hr after (+)-JQ1 treatment vs cells 0 hr after (+)-JQ1 treatment,2,5,Cohen's dz,2.482988,17.40596,Positive,Positive,0.1766213,2.60E-06
+RPCB-19.1.2.1,19,10.1016/j.cell.2011.08.017,10.7554/elife.21253,Relative MYC expression of MM.1S cells harvested 8 hr after (+)-JQ1 treatment vs cells 0 hr after (+)-JQ1 treatment,2,5,Cohen's dz,2.411988,11.224173,Positive,Positive,0.1815468,1.50E-05
+RPCB-19.2.1.1,19,10.1016/j.cell.2011.08.017,10.7554/elife.21253,Overall survival of (+)-JQ1 vs vehicle control,19,24,Hazard ratio,25.92992,3.754594,Positive,Positive,4.00E-05,0.02364086
+RPCB-19.2.2.1,19,10.1016/j.cell.2011.08.017,10.7554/elife.21253,Bioluminescence (tumor burden) of (+)-JQ1 vs vehicle control,19,18,Cohen's d,2.297534,0.557773,Positive,Null-positive,0.0001094824,0.2655945
+RPCB-20.1.1.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Primary tumor growth between LM-4175 with or without Cav1 WT or Cav1 KO pMEFs,34,61,Cohen's d,0.1874,-0.2942,Null,Null-negative,0.8689274,0.06442112
+RPCB-20.1.2.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Total metastatic foci per mouse of LM-4175 vs LM-4175 + Cav1 WT,18,36,Cohen's d,2.563103,0.2914964,Positive,Null-positive,0.01267524,0.1355357
+RPCB-20.1.3.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Total metastatic foci per mouse of LM-4175 vs LM-4175 + Cav1 KO,21,35,Cohen's d,0.6838845,0.645546,Null,Null-positive,0.06234209,0.2635716
+RPCB-20.1.4.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Total metastatic foci per mouse of LM-4175 + Cav1 WT vs LM-4175 + Cav1 KO,27,51,Cohen's d,0.8082212,-0.2267656,Positive,Null-negative,0.01709515,0.2458221
+RPCB-20.2.1.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Percent of fibronectin fibers within +/- 20 degrees from LM-4175 vs LM-4175 + Cav1 WT,13,13,Cohen's d,2.570485,0.3717114,Positive,Null-positive,0.0008880629,0.5277742
+RPCB-20.2.2.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Percent of fibronectin fibers within +/- 20 degrees from LM-4175 + Cav1 WT vs LM-4175 + Cav1 KO,18,15,Cohen's d,1.779157,0.86635,Positive,Null-positive,0.001744839,0.1180168
+RPCB-20.2.3.1,20,10.1016/j.cell.2011.05.040,10.7554/elife.45120,Correlation of percent of fibronectin fibers within +/- 20 degrees and number of metastasis,25,20,Pearson's r,0.8422367,-0.4674479,Positive,Negative,1.30E-07,0.03769116
+RPCB-21.1.1.1,21,10.1126/scitranslmed.3001318,10.7554/elife.17044,Relative tumor volume of A549 xenografts treated with cimetidine vs vehicle,12,27,Cohen's d,1.355951,0.928691,Positive,Positive,0.04073944,0.02357807
+RPCB-21.1.2.1,21,10.1126/scitranslmed.3001318,10.7554/elife.17044,Relative tumor volume of A549 xenografts treated with DOX vs vehicle,12,18,Cohen's d,3.004983,1.263148,Positive,Positive,0.0003985327,0.04057874
+RPCB-21.1.3.1,21,10.1126/scitranslmed.3001318,10.7554/elife.17044,Relative tumor volume of ACHN xenografts treated with cimetidine vs vehicle,12,30,Cohen's d,0.6081211,-0.181138,Null,Null-negative,0.31699,0.3849151
+RPCB-24.1.1.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of siNC vs siSERINC1,8,8,Cohen's d,3.616474,-0.1249458,Positive,Null-negative,0.002190081,0.8655577
+RPCB-24.1.2.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of siNC vs siZNF460,8,8,Cohen's d,0.9328917,0.6358212,Null,Null-positive,0.2351748,0.4031949
+RPCB-24.1.3.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of siNC vs siVAPA,8,8,Glass' delta,5.653017,0.1556105,Positive,Null-positive,0.0007419815,0.8291362
+RPCB-24.1.4.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of siNC vs siCNOT6L,8,8,Glass' delta,3.252155,0.3363867,Positive,Null-positive,0.004015118,0.6850368
+RPCB-24.1.5.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of siNC vs siPTEN,8,8,Glass' delta,8.586207,2.484508,Positive,Positive,0.0003724277,0.01547023
+RPCB-24.2.1.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of EV vs SERINC1-3'UTR,8,12,Cohen's d,2.704109,-1.917353,Positive,Negative,0.008718023,0.007735024
+RPCB-24.2.2.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of EV vs VAPA-3'UTR1,8,12,Glass' delta,4.625142,-1.441733,Positive,Negative,0.01214254,0.0106408
+RPCB-24.2.3.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of EV vs VAPA-3'UTR2,8,12,Cohen's d,5.519549,-2.789833,Positive,Negative,0.0002331278,0.0006895721
+RPCB-24.2.4.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of EV vs CNOT6L-3'UTR1,8,12,Cohen's d,4.569352,-2.551886,Positive,Negative,0.0006512861,0.00129412
+RPCB-24.2.5.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of EV vs CNOT6L-3'UTR2,8,12,Glass' delta,5.195923,-2.293205,Positive,Negative,0.0005563789,0.001362887
+RPCB-24.2.6.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN-3'UTR luciferase reporter activity of EV vs PTEN-3'UTR,8,10,Glass' delta,6.038505,-3.154098,Positive,Negative,0.0007993519,0.0003991548
+RPCB-24.3.1.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siSERINC1 in wild-type HCT116 cells,8,6,Cohen's d,5.508277,1.48191,Positive,Null-positive,0.0002357769,0.143716
+RPCB-24.3.2.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siVAPA in wild-type HCT116 cells,8,6,Cohen's d,6.479283,4.413548,Positive,Positive,9.51E-05,0.005671521
+RPCB-24.3.3.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siCNOT6L in wild-type HCT116 cells,8,6,Cohen's d,6.186268,2.085728,Positive,Null-positive,0.0001234589,0.06300514
+RPCB-24.3.4.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siPTEN in wild-type HCT116 cells,8,6,Glass' delta,11.81928,5.788292,Positive,Positive,0.0001647319,0.0005585633
+RPCB-24.3.5.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siSERINC1 in Dicer-Ex5 HCT116 cells,8,8,Cohen's d,2.975367,2.802613,Positive,Positive,0.005636838,0.007422007
+RPCB-24.3.6.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siVAPA in Dicer-Ex5 HCT116 cells,8,8,Cohen's d,1.004925,0.6332674,Null,Null-positive,0.2050917,0.404974
+RPCB-24.3.7.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siCNOT6L in Dicer-Ex5 HCT116 cells,8,8,Glass' delta,2.708333,3.323902,Positive,Positive,0.007176665,0.03894628
+RPCB-24.3.8.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,PTEN expression of siNC vs siPTEN in Dicer-Ex5 HCT116 cells,8,8,Glass' delta,20.5625,2.075854,Positive,Positive,3.16E-05,0.006015906
+RPCB-24.4.1.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siVAPA in wild-type HCT116 cells,6,8,Cohen's d,6.088486,2.171778,Positive,Positive,0.001728131,0.02190393
+RPCB-24.4.2.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siCNOT6L in wild-type HCT116 cells,6,8,Cohen's d,8.120974,0.4258394,Positive,Null-positive,0.0005738803,0.5690665
+RPCB-24.4.3.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siPTEN in wild-type HCT116 cells,6,8,Cohen's d,8.193411,2.363073,Positive,Positive,0.0005544865,0.01557516
+RPCB-24.4.4.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siPTEN vs siVAPA in Dicer-Ex5 HCT116 cells,6,8,Cohen's d,4.836069,1.491057,Positive,Null-positive,0.004070677,0.07951859
+RPCB-24.4.5.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siPTEN vs siCNOT6L in Dicer-Ex5 HCT116 cells,6,8,Glass' delta,2.919355,2.839691,Positive,Positive,0.0220685,0.01399455
+RPCB-24.4.6.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siPTEN in Dicer-Ex5 HCT116 cells,6,8,Glass' delta,7.677419,2.677871,Positive,Positive,0.005551034,0.002836135
+RPCB-24.4.7.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siVAPA in DU145 cells,6,10,Glass' delta,3.680851,0.4207117,Positive,Null-positive,0.01632962,0.6034163
+RPCB-24.4.8.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siCNOT6L in DU145 cells,6,10,Cohen's d,3.147803,-0.6520032,Positive,Null-negative,0.01822076,0.3327408
+RPCB-24.4.9.1,24,10.1016/j.cell.2011.09.029,10.7554/elife.56651,cell proliferation of siNC vs siPTEN in DU145 cells,6,10,Cohen's d,5.480214,1.624701,Positive,Positive,0.002565041,0.03318543
+RPCB-28.1.1.1,28,10.1038/nm.2284,10.7554/elife.43511,let-7b expression in CD44+ cells relative to CD44- cells,unknown,1,,,,Positive,Positive,,
+RPCB-28.1.2.1,28,10.1038/nm.2284,10.7554/elife.43511,miR-34a expression in CD44+ cells relative to CD44- cells,unknown,1,,,,Positive,Negative,,
+RPCB-28.2.1.1,28,10.1038/nm.2284,10.7554/elife.43511,Tumor weights of LAPC4 cells expressing miR-34a vs negative control,12,14,Glass' delta,1.21875,-0.1689181,Positive,Null-negative,0.0294672,0.7121999
+RPCB-28.2.2.1,28,10.1038/nm.2284,10.7554/elife.43511,miR-34a expression in tumors expression miR-34a vs negative control.,unknown,14,,,,Positive,Negative,,
+RPCB-28.2.3.1,28,10.1038/nm.2284,10.7554/elife.43511,CD44 expression in tumors,unknown,14,Cohen's d,,-0.221784,Positive,Null-negative,,0.6855224
+RPCB-28.3.1.1,28,10.1038/nm.2284,10.7554/elife.43511,Luciferase values of miR-34a expression with wild-type reporter vs M1M2 reporter,6,32,Cohen's d,0.8459824,0.2600372,Positive,Null-positive,0.3586755,0.2738076
+RPCB-28.3.2.1,28,10.1038/nm.2284,10.7554/elife.43511,Luciferase values of miR-34a expression with wild-type reporter vs control expression with wild-type reporter,3,16,Cohen's d,2.18464,0.02047842,Positive,Null-positive,0.06328464,0.9357984
+RPCB-28.3.3.1,28,10.1038/nm.2284,10.7554/elife.43511,Luciferase values of miR-34a expression with M1M2 reporter vs control expression with M1M2 reporter,3,16,Cohen's d,2.114064,-0.3576466,Null,Null-negative,0.06715723,0.1730503
+RPCB-29.1.1.1,29,10.1038/nature10509,10.7554/elife.25306,IC50 values of MV4;11 cells vs largest dose (100 µM) tested in K-562 cells,unknown,5,Cohen's d,,9.226546,Positive,Positive,,3.26E-05
+RPCB-29.2.1.1,29,10.1038/nature10509,10.7554/elife.25306,Relative BCL2 expression of MV4;11 cells treated with I-BET151 vs constant of 1 (DMSO treated cells),3,3,Cohen's d,26,10.30995,Positive,Positive,0.0004927322,0.003121253
+RPCB-29.2.2.1,29,10.1038/nature10509,10.7554/elife.25306,Relative BCL2 expression of K-562 cells treated with I-BET151 vs constant of 1 (DMSO treated cells),3,3,Cohen's d,1.3,-2.035979,Null,Null-negative,0.1531738,0.07185459
+RPCB-29.2.3.1,29,10.1038/nature10509,10.7554/elife.25306,Relative BCL2 expression of MV4;11 cells treated with I-BET151 vs K-562 cells treated with I-BET151,6,6,Cohen's d,17.3413,14.06732,Positive,Positive,2.91E-05,6.66E-05
+RPCB-29.3.1.1,29,10.1038/nature10509,10.7554/elife.25306,Survival of I-BET151 vs vehicle control,10,23,Hazard ratio,10.32306,1.439196,Positive,Null-positive,0.01734749,0.535919
+RPCB-29.3.2.1,29,10.1038/nature10509,10.7554/elife.25306,Leukaemia burden in bone marrow of I-BET151 vs vehicle control,unknown,18,Cliff's delta,,0.1,Positive,Null-positive,,0.7618264
+RPCB-37.1.1.1,37,10.1038/nature11005,10.7554/elife.29747,Effective concentrations of Ewing's sarcoma cell lines vs osteosarcoma cell lines,13,12,Cohen's d,2.955051,0.4716736,Positive,Null-positive,0.01975383,0.771006
+RPCB-37.1.1.2,37,10.1038/nature11005,10.7554/elife.29747,Effective concentrations of Ewing's sarcoma cell lines vs osteosarcoma cell lines,13,12,Cohen's d,2.955051,0.5797031,Positive,Null-positive,0.01975383,0.523471
+RPCB-37.2.1.1,37,10.1038/nature11005,10.7554/elife.29747,IC50 values of EWS-FLI1 transformed cells vs FUS-CHOP transformed cells,6,6,Glass' delta,3.390155,,Positive,Null,0.02174274,
+RPCB-37.2.2.1,37,10.1038/nature11005,10.7554/elife.29747,IC50 values of SK-N-MC cells vs EWS-FLI1 transformed cells,6,6,Glass' delta,0.8026133,,Null,Negative,0.2988429,
+RPCB-37.3.1.1,37,10.1038/nature11005,10.7554/elife.29747,IC50 values of control siRNA transfected cells vs EWS-FLI1 siRNA transfected cells,6,6,Cohen's d,12.45259,,Positive,Null,0.0001077913,
+RPCB-39.1.1.1,39,10.1073/pnas.1121623109,10.7554/elife.18173,Tumor weights of IgG vs anti-CD47 (MIAP410),10,13,Glass' delta,2.541195,-1.131789,Positive,Null-negative,0.00469753,0.103811
+RPCB-39.1.2.1,39,10.1073/pnas.1121623109,10.7554/elife.18173,"hematological counts of NT, IgG, CD47",6,20,,,,Positive,Positive,,
+RPCB-41.1.1.1,41,10.1126/science.1224820,10.7554/elife.34364,Intrinsic doubling time of bacterial growth of pks island deletion vs wild-type,unknown,6,Cohen's d,,1.188402,Null,Null-positive,,0.2192356
+RPCB-41.2.1.1,41,10.1126/science.1224820,10.7554/elife.34364,Overall survival of germ-free Il10-/- mice mono-associated with E.coli NC101 or NC101deltapks,20,84,Hazard ratio,1.691181,1.945032,Null,Positive,0.5402393,0.0230397
+RPCB-42.1.1.1,42,10.1038/nm.2753,10.7554/elife.39944,Met expression in shMet exosomes compared to a constant of 1 (shScr exosomes),unknown,3,,,,Positive,Positive,,
+RPCB-42.2.1.1,42,10.1038/nm.2753,10.7554/elife.39944,Metastatic burden in lungs of shScr injected mice vs liposome,14,12,Cohen's d,2.292559,0.2736501,Positive,Null-positive,0.001052166,0.6456962
+RPCB-42.2.2.1,42,10.1038/nm.2753,10.7554/elife.39944,Metastatic burden in lungs of shScr injected mice vs shMet,14,13,Glass' delta,5.342071,0.2623192,Positive,Null-positive,0.002276347,0.5567099
+RPCB-42.2.3.1,42,10.1038/nm.2753,10.7554/elife.39944,Metastatic burden in femurs of shScr injected mice vs liposome,10,12,Cohen's d,1.937689,0.5447114,Positive,Null-positive,0.01549405,0.3676772
+RPCB-42.2.4.1,42,10.1038/nm.2753,10.7554/elife.39944,Metastatic burden in femurs of shScr injected mice vs shMet,10,13,Cohen's d,1.937689,0.411894,Positive,Null-positive,0.01549405,0.4745926
+RPCB-44.1.1.1,44,10.1038/nature11071,10.7554/elife.21634,Tumor-free survival of GFP vs PREX2-G844D,20,28,Hazard ratio,4.079901,1.076923,Positive,Null-positive,0.03981128,0.8474241
+RPCB-44.1.2.1,44,10.1038/nature11071,10.7554/elife.21634,Tumor-free survival of GFP vs PREX2-Q1430,20,22,Hazard ratio,5.704528,0.968719,Positive,Null-negative,0.01042671,0.9437466
+RPCB-44.1.3.1,44,10.1038/nature11071,10.7554/elife.21634,Tumor-free survival of PREX2-WT vs PREX2-G844D,20,21,Hazard ratio,6.764221,0.808731,Positive,Null-negative,0.0167846,0.6519858
+RPCB-44.1.4.1,44,10.1038/nature11071,10.7554/elife.21634,Tumor-free survival of PREX2-WT vs PREX2-Q1430,20,15,Hazard ratio,9.370483,0.7121782,Positive,Null-negative,0.005007683,0.5287432
+RPCB-47.1.1.1,47,10.1038/nature10860,10.7554/elife.73430,2HG levels in cells expressing IDH1-WT vs IDH1-R132H,unknown,12,Cohen's d,,4.808061,Positive,Positive,,6.23E-08
+RPCB-47.1.2.1,47,10.1038/nature10860,10.7554/elife.73430,2HG levels in cells expressing IDH2-WT vs IDH2-R132H,unknown,12,Cohen's d,,5.397198,Positive,Positive,,9.71E-09
+RPCB-47.1.3.1,47,10.1038/nature10860,10.7554/elife.73430,"H3K4me3 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Cohen's d,2.4622,0.2634,Positive,Null-positive,0.01467993,0.7081679
+RPCB-47.1.4.1,47,10.1038/nature10860,10.7554/elife.73430,"H3K9me3 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Cohen's d,2.5204,0.3142,Positive,Null-positive,0.0124397,0.6763842
+RPCB-47.1.5.1,47,10.1038/nature10860,10.7554/elife.73430,"H3K36me3 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Cohen's d,0.7474,0.3127,Null,Null-positive,0.6172321,0.8617649
+RPCB-47.1.6.1,47,10.1038/nature10860,10.7554/elife.73430,"H3K79me2 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Cohen's d,1.7058,0.1906,Positive,Null-positive,0.09492094,0.5913318
+RPCB-47.1.7.1,47,10.1038/nature10860,10.7554/elife.73430,H3K9me2 levels in cells expressing IDH1-WT vs IDH1-R132H,6,12,Cohen's d,2.611829,0.1371508,Positive,Null-positive,0.01263466,0.8146451
+RPCB-47.1.8.1,47,10.1038/nature10860,10.7554/elife.73430,H3K9me2 levels in cells expressing IDH2-WT vs IDH2-R132H,6,12,Cohen's d,3.454354,0.7591922,Positive,Null-positive,0.002873608,0.2034023
+RPCB-47.1.9.1,47,10.1038/nature10860,10.7554/elife.73430,"Correlation of 2HG levels and H3K4me3 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Pearson's r,0.744,0.2322847,Positive,Null-positive,0.005528176,0.2747297
+RPCB-47.1.10.1,47,10.1038/nature10860,10.7554/elife.73430,"Correlation of 2HG levels and H3K9me2 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Pearson's r,0.819,0.3104728,Positive,Null-positive,0.001119253,0.139789
+RPCB-47.1.11.1,47,10.1038/nature10860,10.7554/elife.73430,"Correlation of 2HG levels and H3K9me3 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Pearson's r,0.732,0.2762519,Positive,Null-positive,0.006798659,0.191312
+RPCB-47.1.12.1,47,10.1038/nature10860,10.7554/elife.73430,"Correlation of 2HG levels and H3K36me3 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Pearson's r,0.667,0.1526915,Positive,Null-positive,0.01782211,0.476283
+RPCB-47.1.13.1,47,10.1038/nature10860,10.7554/elife.73430,"Correlation of 2HG levels and H3K79me2 levels in cells expressing IDH1-WT, IDH1-R132H, IDH2-WT, IDH2-R172K",12,24,Pearson's r,0.713,0.1583788,Positive,Null-positive,0.009242931,0.4598103
+RPCB-47.2.1.1,47,10.1038/nature10860,10.7554/elife.73430,2HG levels in cells expressing IDH2-WT vs IDH2-R132H,unknown,10,Cohen's d,,9.062117,Positive,Positive,,5.49E-07
+RPCB-48.1.1.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,"Total RNA per 1000 cells at 0hr, 1hr, 24hr",6,6,Cohen's d,4.192694,0.8333723,Positive,Null-positive,0.002146524,0.3467888
+RPCB-48.1.1.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,"Total RNA per 1000 cells at 0hr, 1hr, 24hr",6,6,Cohen's d,4.192694,4.106256,Positive,Positive,0.002146524,0.002382405
+RPCB-48.2.1.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Active gene expression at 0 hr vs 1 hr,755,708,Cohen's dz,0.2237983,0.2113187,Positive,Positive,1.26E-09,2.71E-08
+RPCB-48.2.1.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Active gene expression at 0 hr vs 1 hr,755,719,Cohen's dz,0.2237983,0.2028008,Positive,Positive,1.26E-09,7.40E-08
+RPCB-48.2.2.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Active gene expression at 0 hr vs 24 hr,755,708,Cohen's dz,0.3030026,0.1696205,Positive,Positive,3.93E-16,7.47E-06
+RPCB-48.2.2.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Active gene expression at 0 hr vs 24 hr,755,719,Cohen's dz,0.3030026,0.2108336,Positive,Positive,3.93E-16,2.27E-08
+RPCB-48.2.3.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Active gene expression at 1 hr vs 24 hr,755,708,Cohen's dz,0.2893928,0.06571714,Positive,Null-positive,6.72E-15,8.08E-02
+RPCB-48.2.3.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Active gene expression at 1 hr vs 24 hr,755,719,Cohen's dz,0.2893928,0.1584129,Positive,Positive,6.72E-15,2.44E-05
+RPCB-48.2.4.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Silent gene expression at 0 hr vs 1 hr,514,580,Cohen's dz,0.08189812,0.2104791,Null,Positive,0.06391849,5.39E-07
+RPCB-48.2.4.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Silent gene expression at 0 hr vs 1 hr,514,573,Cohen's dz,0.08189812,0.174741,Null,Positive,0.06391849,3.33E-05
+RPCB-48.2.5.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Silent gene expression at 0 hr vs 24 hr,514,580,Cohen's dz,0.1750262,0.1764875,Null,Positive,8.28E-05,2.49E-05
+RPCB-48.2.5.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Silent gene expression at 0 hr vs 24 hr,514,573,Cohen's dz,0.1750262,0.1644395,Null,Positive,8.28E-05,9.30E-05
+RPCB-48.2.6.1,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Silent gene expression at 1 hr vs 24 hr,514,580,Cohen's dz,0.1690928,0.1590314,Null,Positive,1.42E-04,0.0001421408
+RPCB-48.2.6.2,48,10.1016/j.cell.2012.08.026,10.7554/elife.30274,Silent gene expression at 1 hr vs 24 hr,514,573,Cohen's dz,0.1690928,0.1579154,Null,Positive,1.42E-04,1.73E-04
+RPCB-50.1.1.1,50,10.1101/gr.126516.111,10.7554/elife.25801,Change in F. nucleatum DNA in colorectal carcinoma vs adjacent normal tissue,99,40,Cohen's dz,0.5024568,0.426857,Positive,Positive,0.00000252,0.01096665

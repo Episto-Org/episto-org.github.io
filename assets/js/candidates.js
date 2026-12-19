@@ -34,17 +34,21 @@ export function recordLine(c) {
   return parts.join(', ');
 }
 
+const round = (x) => (x == null ? '?' : String(Math.round(x * 100) / 100));
 const num = (x) => (x == null ? '?' : Math.abs(x) >= 1000 ? x.toLocaleString('en') : String(x));
-/** "n 33 → 2,986; r −0.43 → b (unstd) 0.64": original, then replication, from FReD. */
+/** Whose sizes they are, by the source each effect names. */
+export const SIZES_SOURCE = { fred: 'FReD', rpcb: 'RPCB' };
+/** "n 33 → 2,986; r −0.43 → b (unstd) 0.64": original, then replication, from FReD or RPCB. */
 export function sizesLine(effects) {
   if (!effects?.length) return null;
+  const from = [...new Set(effects.map((e) => SIZES_SOURCE[e[6] ?? 'fred'] ?? e[6]))].join(' and ');
   const parts = effects.slice(0, 3).map(([no, nr, eo, to, er, tr]) => {
     const n = no != null || nr != null ? `n ${num(no)} → ${num(nr)}` : null;
-    const es = eo != null || er != null ? `${to ?? 'effect'} ${eo ?? '?'} → ${tr && tr !== to ? `${tr} ` : ''}${er ?? '?'}` : null;
+    const es = eo != null || er != null ? `${to ?? 'effect'} ${round(eo)} → ${tr && tr !== to ? `${tr} ` : ''}${round(er)}` : null;
     return [n, es].filter(Boolean).join(', ');
   }).filter(Boolean);
   if (!parts.length) return null;
-  return `${parts.join('; ')}${effects.length > 3 ? `; and ${effects.length - 3} more effects` : ''} (original → replication, FReD)`;
+  return `${parts.join('; ')}${effects.length > 3 ? `; and ${effects.length - 3} more effects` : ''} (original → replication, ${from})`;
 }
 
 export const reportLink = (id) => (/^https?:/.test(id) ? id : /^10\./.test(id) ? `https://doi.org/${id}` : null);
