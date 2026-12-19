@@ -47,7 +47,7 @@ export async function loadIndex() {
 /** The checker's list plus the browse fields a, j, dm, f, src, w, dt. */
 export async function loadBrowse() {
   const [index, raw, rawIndex] = await Promise.all([loadIndex(), json('browse.json'), json('index.json')]);
-  const sources = [[1, 'retraction-watch'], [2, 'community'], [4, 'flora'], [8, 'i4r']];
+  const sources = [[1, 'retraction-watch'], [2, 'community'], [4, 'flora'], [8, 'i4r'], [16, 'pubmed']];
   index.papers.forEach((r, n) => {
     const [a, j, dm, f, src, w, dt] = raw.rows[n];
     Object.assign(r, {

@@ -8,7 +8,8 @@ change every month.
 Community flags are not a sample of research. They show what members chose to
 check and what lottery panels upheld. Counts here say how often a problem was
 *found and upheld*, not how common it is. Official notices (retractions,
-expressions of concern) come from Retraction Watch and carry its own
+expressions of concern) come from Retraction Watch, and from PubMed where
+Retraction Watch has not recorded them yet, and carry their own
 selection. Prevalence needs a random sample: Episto projects draw one.
 
 ## Files
@@ -58,7 +59,7 @@ selection. Prevalence needs a random sample: Episto projects draw one.
   Piwowar & Orr 2022, arXiv:2205.01833). The selection note above still
   applies: a rate of *found* problems, not of problems.
 - Each source is credited in its own column or file: Retraction Watch
-  (notices), FORRT's FLoRA and FReD (replications, CC BY 4.0, in data/flora/
+  and PubMed (notices; the flag CSV's source column tells them apart), FORRT's FLoRA and FReD (replications, CC BY 4.0, in data/flora/
   and data/fred/), the Reproducibility Project: Cancer Biology (cancer
   biology effects, CC BY 4.0, in data/rpcb/), the Institute for Replication
   (reproductions), OpenCitations and OpenAlex (CC0).

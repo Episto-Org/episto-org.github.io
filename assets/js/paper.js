@@ -48,6 +48,7 @@ function decisionLine(f) {
     return `${verb}: ${f.votesHolds} of ${f.panel} reviewers found the flag holds · round ${f.round} · ${f.decided}`;
   }
   if (f.source === 'i4r') return `Reproduction report by the Institute for Replication${f.decided ? ` · ${f.decided}` : ''} · read from the report's summary or abstract, imported, not decided by a panel`;
+  if (f.source === 'pubmed') return `Official notice recorded in PubMed (US National Library of Medicine)${f.decided ? ` · ${f.decided}` : ''} · not yet in Retraction Watch`;
   if (f.source === 'flora') return `Failed to replicate, recorded by FORRT's FLoRA (CC BY 4.0)${f.decided ? ` · first failed report ${f.decided}` : ''} · imported, not decided by a panel`;
   return `Official notice, recorded by Retraction Watch${f.decided ? ` · ${f.decided}` : ''}`;
 }

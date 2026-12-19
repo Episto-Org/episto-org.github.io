@@ -3,7 +3,7 @@
   "generated": "2026-12-19",
   "month": "2026-12",
   "csv": "flagged-2026-12.csv.gz",
-  "csv_sha256": "74a1ed32686ba020819dd5783165136979ea750c7087d7a8f3f4361a7ad1e17a",
+  "csv_sha256": "96f57d1cd3f0a7bbfbc0f20562dc0d4f8fcb94575a44ff45d129e289901fdbf9",
   "index": "data/index.json",
   "cites": "data/cites/{cite_shard}.json",
   "replications": "data/flora/replications.json",
