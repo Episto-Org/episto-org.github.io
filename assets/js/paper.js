@@ -47,7 +47,7 @@ function decisionLine(f) {
     const verb = f.status === 'withdrawn' ? 'Withdrawn after dispute' : 'Verified';
     return `${verb}: ${f.votesHolds} of ${f.panel} reviewers found the flag holds · round ${f.round} · ${f.decided}`;
   }
-  if (f.source === 'i4r') return `Reproduction report by the Institute for Replication${f.decided ? ` · ${f.decided}` : ''} · read from the report's summary, imported, not decided by a panel`;
+  if (f.source === 'i4r') return `Reproduction report by the Institute for Replication${f.decided ? ` · ${f.decided}` : ''} · read from the report's summary or abstract, imported, not decided by a panel`;
   if (f.source === 'flora') return `Failed to replicate, recorded by FORRT's FLoRA (CC BY 4.0)${f.decided ? ` · first failed report ${f.decided}` : ''} · imported, not decided by a panel`;
   return `Official notice, recorded by Retraction Watch${f.decided ? ` · ${f.decided}` : ''}`;
 }
@@ -141,8 +141,8 @@ async function init() {
   const i4r = reproductions?.papers[doiOf(paper?.id ?? id) ?? ''] ?? null;
   const i4rSection = () => (i4r ? [
     h('h2', null, 'Reproduction reports'),
-    h('ul', null, i4r.map((x) => h('li', null, `${x.label}: `, h('a', { href: x.url, rel: 'noopener noreferrer' }, `I4R discussion paper ${x.number}`), x.year ? ` (${x.year})` : ''))),
-    h('p', { class: 'hint' }, 'From the ', h('a', { href: 'https://i4replication.org/', rel: 'noopener noreferrer' }, 'Institute for Replication'), ". Episto's reading of each report's summary; follow the link to read the report."),
+    h('ul', null, i4r.map((x) => h('li', null, `${x.label}: `, h('a', { href: x.url, rel: 'noopener noreferrer' }, x.name ?? `I4R discussion paper ${x.number}`), x.year ? ` (${x.year})` : ''))),
+    h('p', { class: 'hint' }, 'From the ', h('a', { href: 'https://i4replication.org/', rel: 'noopener noreferrer' }, 'Institute for Replication'), ", from its discussion papers and its reports on ", h('a', { href: 'https://zenodo.org/communities/i4r-reports/', rel: 'noopener noreferrer' }, 'Zenodo'), " (CC BY 4.0). Episto's reading of each report's summary or abstract; follow the link to read the report."),
   ] : []);
   if (!paper && (rep || i4r)) {
     if (!rep) {
@@ -184,7 +184,7 @@ async function init() {
     builds: paper.propagated,
     reports: [
       ...(rep?.reports ?? []).map(([rid, v, year, title]) => ({ href: reportLink(rid) ?? '#', kind: v === 'failed' ? 'failed' : v === 'successful' || v === 'robust' || v === 'reproducible' ? 'holds' : 'other', label: `${VERDICT[v] ?? v}: ${title || rid}${year ? ` (${year})` : ''} (FORRT FLoRA)`, text: `${VERDICT[v] ?? v}${year ? ` ${year}` : ''}` })),
-      ...(i4r ?? []).map((x) => ({ href: x.url, kind: x.reading === 'failed' || x.reading === 'not-robust' ? 'failed' : x.reading === 'holds' ? 'holds' : 'other', label: `${x.label}: I4R discussion paper ${x.number}`, text: `I4R ${x.number}` })),
+      ...(i4r ?? []).map((x) => ({ href: x.url, kind: x.reading === 'failed' || x.reading === 'not-robust' ? 'failed' : x.reading === 'holds' ? 'holds' : 'other', label: `${x.label}: ${x.name ?? `I4R discussion paper ${x.number}`}`, text: x.number ? `I4R ${x.number}` : 'I4R' })),
     ],
     // From the paper's own year: earlier citing dates are errors in the links.
     years: (paper.citations?.years ?? []).filter(([y]) => !paper.year || y >= paper.year),

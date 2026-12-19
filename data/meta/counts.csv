@@ -260,10 +260,12 @@ flora,transparency,failed-replication,major,imported,social,Social Sciences,2019
 flora,transparency,failed-replication,major,imported,social,Social Sciences,2020,4
 flora,transparency,failed-replication,major,imported,social,Social Sciences,2021,3
 flora,transparency,failed-replication,major,imported,social,Social Sciences,2022,3
+i4r,transparency,failed-reproduction,major,imported,,,,2
 i4r,transparency,failed-reproduction,major,imported,health,Medicine,2024,1
+i4r,transparency,not-robust,caution,imported,,,,1
 i4r,transparency,not-robust,caution,imported,social,"Economics, Econometrics and Finance",2020,1
-i4r,transparency,not-robust,caution,imported,social,Psychology,2024,1
-i4r,transparency,not-robust,caution,imported,social,Social Sciences,2022,1
+i4r,transparency,not-robust,caution,imported,social,Psychology,,1
+i4r,transparency,not-robust,caution,imported,social,Social Sciences,,1
 notice,design,misidentified-materials,critical,official,health,,1990,3
 notice,design,misidentified-materials,critical,official,health,,1991,1
 notice,design,misidentified-materials,critical,official,health,,1997,1
